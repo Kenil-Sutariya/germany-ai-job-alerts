@@ -1,18 +1,54 @@
 {
-  "sha": "9f2b93914cda04fdedc3c3d25ed3577e871b1cd9",
+  "sha": "625b8b53cf265fe09d80e02ca17582516e734e08",
   "rules_version": "4.2",
-  "generated_at": "2026-11-28T04:58:00.606030+00:00",
+  "generated_at": "2026-11-28T21:39:22.370354+00:00",
   "jobs": [
     {
-      "id": "fd7a4f6f380596aeb775c9a2",
-      "title": "Applied AI Engineer",
-      "url": "https://de.indeed.com/viewjob?jk=6e78cf5ec9c05fdb",
-      "company": "VOY",
+      "id": "9dd4fcb8b8e16cb422e4eac0",
+      "title": "Junior Data Scientist (m/w/d) - Tegtmeier Internet Solutions GmbH",
+      "url": "https://www.linkedin.com/jobs/view/4494255048",
+      "company": "Sinnkontor",
+      "location": "Hamburg, Hamburg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "7e3f08c94be63e99773961c0",
+      "title": "AI Research Engineer - Reinforcement Learning",
+      "url": "https://www.linkedin.com/jobs/view/4486602277",
+      "company": "Helsing",
+      "location": "Berlin, Berlin",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "cd05736a24e733605f1cf8b1",
+      "title": "AI Innovation Engineer NCE (m/f/d)",
+      "url": "https://de.indeed.com/viewjob?jk=4839bea995afd5ac",
+      "company": "Vestas",
       "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
+        "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -22,27 +58,9 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "8c07a1f9682040359be317fb",
-      "title": "AI Platform Engineer (m/w/d) – Betrieb unserer KI-Plattform Remix - Hybridmodell am Standort Düsseldorf",
-      "url": "https://de.indeed.com/viewjob?jk=29a771f63a0e05e3",
-      "company": "Cheil",
-      "location": "Düsseldorf, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "2571576dd0b05369b3b42176",
-      "title": "AI Innovation Engineer NCE (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=132fa16dc0479e04",
+      "id": "bb26b1ac737385aa6e5c8c4e",
+      "title": "AI Innovation Consultant NCE (m/f/d)",
+      "url": "https://de.indeed.com/viewjob?jk=7f9c2600fbbe33e4",
       "company": "Vestas",
       "location": "Hamburg, HH",
       "description": "",
@@ -58,83 +76,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "d6a93345d627e38bc1793b73",
-      "title": "AI Innovation Engineer, Google Cloud",
-      "url": "https://de.indeed.com/viewjob?jk=2c012a89cfbac83f",
-      "company": "Google",
-      "location": "Berlin, BE",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "05867641e612f42e42451feb",
-      "title": "Product Designer (AI x Greentech) (m/f/d)",
-      "url": "https://www.linkedin.com/jobs/view/4495819817",
-      "company": "Reonic",
-      "location": "Berlin",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "560adc3efa64166bb03a6a46",
-      "title": "AI Innovation Consultant NCE (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=187fb0c96891fb3a",
-      "company": "Vestas",
-      "location": "Berlin, BE",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "6c329c9265d02a17283387af",
-      "title": "Founding Engineer (m/w/d) – AI-Native Full-Stack & Cloud",
-      "url": "https://de.indeed.com/viewjob?jk=c2a979daf5fbd70b",
-      "company": "Bernhardt & Thoma AI Systems",
-      "location": "Konstanz, BW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "255995ae74de54848cba0073",
-      "title": "Technical Customer Support Engineer (m/f/d) Energy Management & AI",
-      "url": "https://de.indeed.com/viewjob?jk=3409733566f9f714",
-      "company": "etalytics GmbH",
-      "location": "Darmstadt, HE",
+      "id": "422355c06e927c75f25444ba",
+      "title": "Praktikant (m/w/d) Data & AI / Full Stack Development",
+      "url": "https://de.indeed.com/viewjob?jk=a9714ee3e86de310",
+      "company": "Villeroy & Boch",
+      "location": "Mettlach, SL",
       "description": "",
       "status": "review",
       "reasons": [
