@@ -1,12 +1,12 @@
 {
-  "sha": "625b8b53cf265fe09d80e02ca17582516e734e08",
+  "sha": "a50c410c4604f271abe3afbb68b14326088c12b7",
   "rules_version": "4.2",
-  "generated_at": "2026-11-28T21:39:22.370354+00:00",
+  "generated_at": "2026-11-29T02:38:34.542949+00:00",
   "jobs": [
     {
-      "id": "9dd4fcb8b8e16cb422e4eac0",
-      "title": "Junior Data Scientist (m/w/d) - Tegtmeier Internet Solutions GmbH",
-      "url": "https://www.linkedin.com/jobs/view/4494255048",
+      "id": "f6b1f4e07a9327467a32a7f6",
+      "title": "Junior Machine Learning Engineer (m/w/d) - Tegtmeier Internet Solutions GmbH",
+      "url": "https://www.linkedin.com/jobs/view/4494242633",
       "company": "Sinnkontor",
       "location": "Hamburg, Hamburg",
       "description": "",
@@ -22,15 +22,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "7e3f08c94be63e99773961c0",
-      "title": "AI Research Engineer - Reinforcement Learning",
-      "url": "https://www.linkedin.com/jobs/view/4486602277",
-      "company": "Helsing",
-      "location": "Berlin, Berlin",
+      "id": "b32eb5d461f9816d6755668b",
+      "title": "Doctoral Thesis - Generative AI for Scenario-Based Testing of Automated Driving Systems (f/m/div)",
+      "url": "https://de.indeed.com/viewjob?jk=7ca85a6d74d6c057",
+      "company": "Infineon Technologies",
+      "location": "Munich, BY",
       "description": "",
       "status": "review",
       "reasons": [
-        "related role with AI evidence in title; description needed",
+        "AI/ML primary title",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -40,15 +40,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "cd05736a24e733605f1cf8b1",
-      "title": "AI Innovation Engineer NCE (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=4839bea995afd5ac",
-      "company": "Vestas",
+      "id": "c5319783db4d27a18b0d76a7",
+      "title": "AI Engineer (all genders)",
+      "url": "https://de.indeed.com/viewjob?jk=6c42542e3b31abae",
+      "company": "heyData GmbH",
       "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
+        "AI/ML primary title",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -58,11 +58,47 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "bb26b1ac737385aa6e5c8c4e",
-      "title": "AI Innovation Consultant NCE (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=7f9c2600fbbe33e4",
-      "company": "Vestas",
-      "location": "Hamburg, HH",
+      "id": "e3f8914ea8ff597ab22be001",
+      "title": "AI Engineer (all genders)",
+      "url": "https://www.linkedin.com/jobs/view/4495345349",
+      "company": "heyData",
+      "location": "Berlin, Berlin",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "a910dc312fe5b0498801dd52",
+      "title": "Engineer, PEG AI and Machine Learning Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4494090823",
+      "company": "Bain & Company",
+      "location": "Greater Dusseldorf Area",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "657beba871e77e0854eacbf8",
+      "title": "AI Product Manager (Libra-Legal AI Assistant) (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4495303849",
+      "company": "Wolters Kluwer",
+      "location": "Berlin, Berlin",
       "description": "",
       "status": "review",
       "reasons": [
@@ -76,11 +112,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "422355c06e927c75f25444ba",
-      "title": "Praktikant (m/w/d) Data & AI / Full Stack Development",
-      "url": "https://de.indeed.com/viewjob?jk=a9714ee3e86de310",
-      "company": "Villeroy & Boch",
-      "location": "Mettlach, SL",
+      "id": "9fdb4082bcfeee190f3b4a9a",
+      "title": "Wissenschaftlicher Mitarbeiter (m/w/d) im Digitalisierungskolleg „Human Agency in the Age of AI – Digitale Mündigkeit und kreative Kompetenzentwicklung im Umgang mit KI“ (HUMAIN)",
+      "url": "https://de.indeed.com/viewjob?jk=f175799c6e53eddd",
+      "company": "Technische Hochschule Ingolstadt (THI)",
+      "location": "Ingolstadt, BY",
       "description": "",
       "status": "review",
       "reasons": [
