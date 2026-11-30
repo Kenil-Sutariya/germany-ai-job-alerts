@@ -1,19 +1,19 @@
 {
-  "sha": "b914f34b4cf277215ba2f642b610ba40a553a1a9",
+  "sha": "d59fea3df9a412802851f2489dd6701f10b54682",
   "rules_version": "4.2",
-  "generated_at": "2026-11-29T19:07:28.494943+00:00",
+  "generated_at": "2026-11-30T01:18:02.693889+00:00",
   "jobs": [
     {
-      "id": "fe5a405a30c245d34860cd95",
-      "title": "Social Media & Performance Marketing Manager (m/w/d) – Teilzeit | KI & Advertising",
-      "url": "https://de.indeed.com/viewjob?jk=8ee8cb7239cd1877",
-      "company": "swipecor GmbH",
-      "location": "Geisenhausen, BY",
+      "id": "5df3d1d403b45a533e4c04cd",
+      "title": "Software Engineer, Voice AI / Backend",
+      "url": "https://de.indeed.com/viewjob?jk=f27085619ddcf445",
+      "company": "CLERA",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -22,16 +22,34 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "bd7ea1889afb3437695d0cf5",
-      "title": "Business Analyst Schwerpunkt KI Prozessberatung (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=7080843dcece91fb",
-      "company": "MARKANT Gruppe",
-      "location": "Offenburg, BW",
+      "id": "55a94d0eba8940538d9d8457",
+      "title": "Founding Full Stack Engineer, AI",
+      "url": "https://de.indeed.com/viewjob?jk=eb3fef49e9034e11",
+      "company": "CLERA",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "5224f1f0b3ae5ae631a755ca",
+      "title": "AI Product Manager (Libra-Legal AI Assistant) (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=fa392a5969af59b6",
+      "company": "Wolters Kluwer",
+      "location": "Berlin, BE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
