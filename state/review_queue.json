@@ -1,6 +1,241 @@
 {
-  "sha": "f8fc680967de6d1d51f409cd125c2eb60bb3a08d",
+  "sha": "faf3d2a708ca1bd63bd47e20ad6a5da287dedea3",
   "rules_version": "4.2",
-  "generated_at": "2026-11-30T09:59:08.873997+00:00",
-  "jobs": []
+  "generated_at": "2026-11-30T23:17:56.183223+00:00",
+  "jobs": [
+    {
+      "id": "257f8a8a4633a8e0b8d38dd1",
+      "title": "AI Platform Engineer (m/f/d)",
+      "url": "https://de.indeed.com/viewjob?jk=97ba13b950df674f",
+      "company": "KLA",
+      "location": "Dresden, SN",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "738a89c3eeb8980fe8a52782",
+      "title": "Data Scientist Pricing (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=dfdc7ac75e1f997f",
+      "company": "METRO Deutschland GmbH",
+      "location": "Düsseldorf, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "c703ddedc9ac80f202983a27",
+      "title": "Data Scientist - Statistics & AI - Hybrid - Frankfurt - €75,000-90,000",
+      "url": "https://www.linkedin.com/jobs/view/4496318893",
+      "company": "Findr",
+      "location": "Frankfurt, Hesse",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "86d33cce8c8e7d305bf84596",
+      "title": "AI Engineer / Machine Learning Engineer (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4496353376",
+      "company": "Computer Futures",
+      "location": "Cologne, North Rhine-Westphalia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "acdfad72ed5dfb69655ad949",
+      "title": "Junior Fullstack Developer – React Native & AI (all genders)",
+      "url": "https://de.indeed.com/viewjob?jk=7e52f3475a8bdcbb",
+      "company": "Finanztip Verbraucherinformation GmbH",
+      "location": "Munich, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "2bf0f193c4baffc772b63535",
+      "title": "Research Assistant/Associate - Postdoc or Doctoral Candidate (f/m/d) AI ethics, social epistemology, political epistemology, philosophy of technology",
+      "url": "https://de.indeed.com/viewjob?jk=8b749f14872bd275",
+      "company": "RWTH Aachen University",
+      "location": "Aachen, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "4a547f14708f65a7ceb82717",
+      "title": "Data Scientist, Data Quality & Provenance",
+      "url": "https://de.indeed.com/viewjob?jk=eb160cf59ba44f3c",
+      "company": "Wayve",
+      "location": "Leonberg, BW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "2c791291cd4873377d3eca81",
+      "title": "KI Anwendungsentwickler (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=125dd6587fb703df",
+      "company": "LUSINI Group",
+      "location": "Wertingen, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "1a51c3ea09b364075a36a9e8",
+      "title": "Wissenschaftlicher Mitarbeiter (m/w/d) für angewandte KI und Operations Research (100%)",
+      "url": "https://de.indeed.com/viewjob?jk=efb286ca275a325c",
+      "company": "Technische Hochschule Ingolstadt (THI)",
+      "location": "Ingolstadt, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "f166717e2e8d9de4a44cd22b",
+      "title": "Wissenschaftlicher Mitarbeiter (m/w/d) Digitalisierung und KI in der klinischen Versorgung – Projekt MIRACLE",
+      "url": "https://de.indeed.com/viewjob?jk=8f92ae8898c17662",
+      "company": "BG Kliniken - Klinikverbund der gesetzlichen Unfallversicherung gGmbH",
+      "location": "Bochum, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "3840f846c6ea252e8c73e14f",
+      "title": "Wissenschaftlicher Mitarbeiter (m/w/d) für angewandte KI und Operations Research (100%)",
+      "url": "https://www.linkedin.com/jobs/view/4496376052",
+      "company": "Technische Hochschule Ingolstadt",
+      "location": "Ingolstadt, Bavaria",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "3ed34d62196b0655be9f83d5",
+      "title": "Wissenschaftliche*r Mitarbeiter*in - KI und Simulation für die industrielle Anwendung",
+      "url": "https://www.linkedin.com/jobs/view/4495990179",
+      "company": "Fraunhofer IPA",
+      "location": "Schweinfurt, Bavaria",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "574daf5877aa7fda056c02da",
+      "title": "Wissenschaftlicher Mitarbeiter Digital Manufacturing, KI & Additive Fertigung (all genders)",
+      "url": "https://www.linkedin.com/jobs/view/4495307692",
+      "company": "Fraunhofer IWU",
+      "location": "Dresden, Saxony",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    }
+  ]
 }
