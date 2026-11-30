@@ -1,61 +1,6 @@
 {
-  "sha": "d59fea3df9a412802851f2489dd6701f10b54682",
+  "sha": "f8fc680967de6d1d51f409cd125c2eb60bb3a08d",
   "rules_version": "4.2",
-  "generated_at": "2026-11-30T01:18:02.693889+00:00",
-  "jobs": [
-    {
-      "id": "5df3d1d403b45a533e4c04cd",
-      "title": "Software Engineer, Voice AI / Backend",
-      "url": "https://de.indeed.com/viewjob?jk=f27085619ddcf445",
-      "company": "CLERA",
-      "location": "Berlin, BE",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "55a94d0eba8940538d9d8457",
-      "title": "Founding Full Stack Engineer, AI",
-      "url": "https://de.indeed.com/viewjob?jk=eb3fef49e9034e11",
-      "company": "CLERA",
-      "location": "Berlin, BE",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "5224f1f0b3ae5ae631a755ca",
-      "title": "AI Product Manager (Libra-Legal AI Assistant) (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=fa392a5969af59b6",
-      "company": "Wolters Kluwer",
-      "location": "Berlin, BE",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    }
-  ]
+  "generated_at": "2026-11-30T09:59:08.873997+00:00",
+  "jobs": []
 }
