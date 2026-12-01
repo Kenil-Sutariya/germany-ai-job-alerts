@@ -1,19 +1,19 @@
 {
-  "sha": "faf3d2a708ca1bd63bd47e20ad6a5da287dedea3",
+  "sha": "4dac1251de7f66a04f90ec10b276f1295fc60f58",
   "rules_version": "4.2",
-  "generated_at": "2026-11-30T23:17:56.183223+00:00",
+  "generated_at": "2026-12-01T11:56:00.099313+00:00",
   "jobs": [
     {
-      "id": "257f8a8a4633a8e0b8d38dd1",
-      "title": "AI Platform Engineer (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=97ba13b950df674f",
-      "company": "KLA",
-      "location": "Dresden, SN",
+      "id": "772ac87d55553945831a8b91",
+      "title": "AI Automation Engineer / Full-Stack-Entwickler (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=b1e62e61087fed98",
+      "company": "Ferienwohnung Bad Dürrheim",
+      "location": "Home Office",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -22,65 +22,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "738a89c3eeb8980fe8a52782",
-      "title": "Data Scientist Pricing (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=dfdc7ac75e1f997f",
-      "company": "METRO Deutschland GmbH",
-      "location": "Düsseldorf, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "c703ddedc9ac80f202983a27",
-      "title": "Data Scientist - Statistics & AI - Hybrid - Frankfurt - €75,000-90,000",
-      "url": "https://www.linkedin.com/jobs/view/4496318893",
-      "company": "Findr",
-      "location": "Frankfurt, Hesse",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "86d33cce8c8e7d305bf84596",
-      "title": "AI Engineer / Machine Learning Engineer (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4496353376",
-      "company": "Computer Futures",
-      "location": "Cologne, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "acdfad72ed5dfb69655ad949",
+      "id": "5075c91a9042dec5a1414324",
       "title": "Junior Fullstack Developer – React Native & AI (all genders)",
-      "url": "https://de.indeed.com/viewjob?jk=7e52f3475a8bdcbb",
-      "company": "Finanztip Verbraucherinformation GmbH",
-      "location": "Munich, BY",
+      "url": "https://www.linkedin.com/jobs/view/4496351086",
+      "company": "Finanztip",
+      "location": "Munich, Bavaria",
       "description": "",
       "status": "review",
       "reasons": [
@@ -94,34 +40,16 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "2bf0f193c4baffc772b63535",
-      "title": "Research Assistant/Associate - Postdoc or Doctoral Candidate (f/m/d) AI ethics, social epistemology, political epistemology, philosophy of technology",
-      "url": "https://de.indeed.com/viewjob?jk=8b749f14872bd275",
-      "company": "RWTH Aachen University",
-      "location": "Aachen, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "4a547f14708f65a7ceb82717",
-      "title": "Data Scientist, Data Quality & Provenance",
-      "url": "https://de.indeed.com/viewjob?jk=eb160cf59ba44f3c",
-      "company": "Wayve",
-      "location": "Leonberg, BW",
+      "id": "79bc8792db1fcc1ef017b9e3",
+      "title": "Akademischer Mitarbeiter (w/m/d) Fakultät Vermessung, Informatik und Mathematik - OntoSPM_LLM",
+      "url": "https://www.linkedin.com/jobs/view/4494599018",
+      "company": "HFT Wirtschaftspsychologie",
+      "location": "Stuttgart, Baden-Württemberg",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -130,47 +58,31 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "2c791291cd4873377d3eca81",
-      "title": "KI Anwendungsentwickler (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=125dd6587fb703df",
-      "company": "LUSINI Group",
-      "location": "Wertingen, BY",
+      "id": "abacb2981db85741dd590ff1",
+      "title": "PhD Human-Centric Development and Evaluation of AI Agents for Corporate Innovation (f/m/x)",
+      "url": "https://de.indeed.com/viewjob?jk=da491160c402786b",
+      "company": "BMW Group",
+      "location": "Munich, BY",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "1a51c3ea09b364075a36a9e8",
-      "title": "Wissenschaftlicher Mitarbeiter (m/w/d) für angewandte KI und Operations Research (100%)",
-      "url": "https://de.indeed.com/viewjob?jk=efb286ca275a325c",
-      "company": "Technische Hochschule Ingolstadt (THI)",
-      "location": "Ingolstadt, BY",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "f166717e2e8d9de4a44cd22b",
-      "title": "Wissenschaftlicher Mitarbeiter (m/w/d) Digitalisierung und KI in der klinischen Versorgung – Projekt MIRACLE",
-      "url": "https://de.indeed.com/viewjob?jk=8f92ae8898c17662",
-      "company": "BG Kliniken - Klinikverbund der gesetzlichen Unfallversicherung gGmbH",
-      "location": "Bochum, NW",
+      "id": "2000df3b6db7b794fb203efa",
+      "title": "AI & Data Solution Engineer",
+      "url": "https://de.indeed.com/viewjob?jk=cbf496aa862efa33",
+      "company": "KORIAN",
+      "location": "Munich, BY",
       "description": "",
       "status": "review",
       "reasons": [
@@ -184,11 +96,29 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "3840f846c6ea252e8c73e14f",
-      "title": "Wissenschaftlicher Mitarbeiter (m/w/d) für angewandte KI und Operations Research (100%)",
-      "url": "https://www.linkedin.com/jobs/view/4496376052",
-      "company": "Technische Hochschule Ingolstadt",
-      "location": "Ingolstadt, Bavaria",
+      "id": "d64d721dfa5a2b8e9cf8f87c",
+      "title": "Koordinatorin für KI-Strategie und -Governance (w/m//d)",
+      "url": "https://de.indeed.com/viewjob?jk=0b6c4f650490c75f",
+      "company": "Deutsches Elektronen-Synchrotron DESY",
+      "location": "Hamburg, HH",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "92d8243df18b81f42f437b84",
+      "title": "Agile Coach – Prozessoptimierung & KI (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4494585380",
+      "company": "Creditreform Group",
+      "location": "Neuss, North Rhine-Westphalia",
       "description": "",
       "status": "review",
       "reasons": [
@@ -202,11 +132,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "3ed34d62196b0655be9f83d5",
-      "title": "Wissenschaftliche*r Mitarbeiter*in - KI und Simulation für die industrielle Anwendung",
-      "url": "https://www.linkedin.com/jobs/view/4495990179",
-      "company": "Fraunhofer IPA",
-      "location": "Schweinfurt, Bavaria",
+      "id": "b9815f485c7090252af8bf72",
+      "title": "IT-Projektmanager für Delivery und E2E-Projektsteuerung von KI-gestützten Produkten mit großem Impact (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4494570937",
+      "company": "PropertyExpert GmbH",
+      "location": "Monheim, North Rhine-Westphalia",
       "description": "",
       "status": "review",
       "reasons": [
@@ -220,11 +150,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "574daf5877aa7fda056c02da",
-      "title": "Wissenschaftlicher Mitarbeiter Digital Manufacturing, KI & Additive Fertigung (all genders)",
-      "url": "https://www.linkedin.com/jobs/view/4495307692",
-      "company": "Fraunhofer IWU",
-      "location": "Dresden, Saxony",
+      "id": "b3e834fbeeaeb6ae9988dfb3",
+      "title": "EY-Parthenon Berater AI Transformation - Strategy and Transactions (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4494530161",
+      "company": "EY-Parthenon",
+      "location": "Berlin, Berlin",
       "description": "",
       "status": "review",
       "reasons": [
