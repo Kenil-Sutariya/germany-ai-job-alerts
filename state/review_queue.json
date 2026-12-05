@@ -1,19 +1,19 @@
 {
-  "sha": "0c30514c7b01003e0419c94b43d503de60195e2c",
+  "sha": "35a42d2912f9c46eea46e59e64857d8b75f09735",
   "rules_version": "4.2",
-  "generated_at": "2026-12-05T13:51:42.925325+00:00",
+  "generated_at": "2026-12-05T21:38:46.864491+00:00",
   "jobs": [
     {
-      "id": "2787d50b77a29e9a49aaaf0d",
-      "title": "AI Engineer (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=07d8bde6079a9329",
-      "company": "Elektro Kreutzpointner GmbH",
-      "location": "Burghausen, BY",
+      "id": "9d70c3bce808acafed2070d6",
+      "title": "AI Engineer, Scientific Machine Learning",
+      "url": "https://de.indeed.com/viewjob?jk=305c756d8fe3c041",
+      "company": "ODD Europe",
+      "location": "Hamburg, HH",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -22,11 +22,29 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "7523f6aec503f73442dcede2",
-      "title": "Security Engineer (m/f/d) | Legal AI Tech Scale-up | Full Remote",
-      "url": "https://de.indeed.com/viewjob?jk=2a9b0032a219e230",
-      "company": "Noxtua AG",
-      "location": "Home Office",
+      "id": "64c4b6dc2fde1d3489712c14",
+      "title": "AI ML Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4496130814",
+      "company": "Code Compass 🧭",
+      "location": "Hamburg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "7c63a11a8b4c1d71b968224d",
+      "title": "(Junior) Softwareentwickler (m/w/d) – Webshop & KI-gestützte Entwicklung",
+      "url": "https://www.linkedin.com/jobs/view/4495781912",
+      "company": "Inwerk GmbH",
+      "location": "Meerbusch, North Rhine-Westphalia",
       "description": "",
       "status": "review",
       "reasons": [
@@ -40,11 +58,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "f0ad685ac95ad6b5dec9d8d5",
-      "title": "Security Engineer (m/f/d) | Legal AI Tech Scale-up | Full Remote",
-      "url": "https://www.linkedin.com/jobs/view/4496108767",
-      "company": "Noxtua",
-      "location": "Germany",
+      "id": "abefa0afd9159a6c3ef256a7",
+      "title": "UI / UX & API Enwtwickler mit KI & Claude Erfahrung (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4495489606",
+      "company": "pakajo",
+      "location": "Hamburg, Hamburg",
       "description": "",
       "status": "review",
       "reasons": [
@@ -58,16 +76,34 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "e5f4089d818580ca1d38c75c",
-      "title": "Wissenschaftliche*r Mitarbeiter*in (w/m/d) KI, Computer Vision und Projektmanagement",
-      "url": "https://de.indeed.com/viewjob?jk=5b76576e9902b83d",
-      "company": "BIBA – Bremer Institut für Produktion und Logistik GmbH",
-      "location": "Bremen, HB",
+      "id": "c6f37550db271d1212faa454",
+      "title": "Full-Stack Engineer (m/w/d) Frontend & KI-first Serviced Apartments – in MÜNCHEN",
+      "url": "https://www.linkedin.com/jobs/view/4495406495",
+      "company": "Brera Serviced Apartments",
+      "location": "Munich, Bavaria",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "015c68d150f14f51e785d4a7",
+      "title": "Business & Data Analyst – Controlling & KI (m/w/d) Arbeitsort: Lorsch",
+      "url": "https://de.indeed.com/viewjob?jk=394534e9a42f3c98",
+      "company": "PRISMAN GmbH",
+      "location": "Darmstadt, HE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
