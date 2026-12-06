@@ -1,38 +1,18 @@
 {
-  "sha": "0bc66cdd39bbeadf78a9ec4918d487677d315272",
+  "sha": "6cf89a33878e8aff2b2e7e6569b19acc0401489f",
   "rules_version": "4.2",
-  "generated_at": "2026-12-06T10:57:30.271662+00:00",
+  "generated_at": "2026-12-06T19:07:36.866559+00:00",
   "jobs": [
     {
-      "id": "58cdd4aa498afa85f92f6e15",
-      "title": "Technical Product Manager - Agentic AI Platform (f/m/d) Remote Europe",
-      "url": "https://www.linkedin.com/jobs/view/4497377577",
-      "company": "Otera",
-      "location": "Berlin, Berlin",
+      "id": "2b45783efefbeb68d96957be",
+      "title": "AI Strategy Consultant (all genders)",
+      "url": "https://de.indeed.com/viewjob?jk=f40d3b5d54be1037",
+      "company": "valantic GmbH",
+      "location": "Düsseldorf, NW",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "330262d799563f6c372d1232",
-      "title": "Referent*in als \"Data Scientist\" (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4497526415",
-      "company": "Bundesministerium für Arbeit u. Soziales Dienstsitz Berlin",
-      "location": "Berlin, Berlin",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
+        "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
