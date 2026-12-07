@@ -1,14 +1,32 @@
 {
-  "sha": "3c6d1fa5730a7de3e6b86ecfe8173a279459994e",
+  "sha": "02573551bc3576d770991f752950acf7e03872c5",
   "rules_version": "4.2",
-  "generated_at": "2026-12-07T09:50:37.994222+00:00",
+  "generated_at": "2026-12-07T23:24:57.004855+00:00",
   "jobs": [
     {
-      "id": "a5bcb0f10249528c07eac370",
-      "title": "AI Platform Engineer Retail Banking (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=4e554d563b234f6a",
-      "company": "Deutsche Kreditbank AG",
-      "location": "Berlin, BE",
+      "id": "82fdfdefb8d811aec64e0908",
+      "title": "Junior AI Automation Engineer (m/w/d) – Vollzeit",
+      "url": "https://de.indeed.com/viewjob?jk=feb8efcbb95593ff",
+      "company": "BZKI Bildungszentrum für künstliche Intelligenz GmbH",
+      "location": "Kempen, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "e28d23eb645f8db8450791c6",
+      "title": "Data Scientist/AI Engineer",
+      "url": "https://de.indeed.com/viewjob?jk=56713319b7515d0d",
+      "company": "Just Eat",
+      "location": "Berlin-Kreuzberg, BE",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,11 +40,191 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "d34984f2d7c9e190d1d3e0b3",
+      "id": "ccb3b1754a9207ce86055049",
+      "title": "AI Engineer",
+      "url": "https://de.indeed.com/viewjob?jk=88b575db8ea5a71c",
+      "company": "Web Computing GmbH",
+      "location": "Home Office",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "bf8f61b6120b55677d1b3b0c",
+      "title": "AI Engineer (C++/Java) (m/f/d)",
+      "url": "https://de.indeed.com/viewjob?jk=32bbf1801930d9b6",
+      "company": "Advantest",
+      "location": "Duisburg, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "2c8b62a341cd4cbe45cde4ff",
+      "title": "Data Scientist (Measurement & Signal Processing) (f/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=92fd85c46c9a88e4",
+      "company": "QuantumDiamonds",
+      "location": "Munich, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "df0f61eb380b25d88f334c09",
+      "title": "AI Engineer (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4499243813",
+      "company": "mitteldeutsche IT",
+      "location": "Leipzig, Saxony",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "953a9ad159334db1801c3077",
+      "title": "AI Engineer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=fd22997f9763c8c8",
+      "company": "Interroll",
+      "location": "Hückelhoven, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "c4c6fa9447e859eab5a468c0",
+      "title": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote",
+      "url": "https://de.indeed.com/viewjob?jk=42db3c8963235788",
+      "company": "SKINBRO GmbH",
+      "location": "Hamburg, HH",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "d24de632e954d463075660c6",
+      "title": "Data Scientist Pricing (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=65d74c49c724214e",
+      "company": "METRO Deutschland GmbH",
+      "location": "Düsseldorf, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "2028fe4ea0c86ca44d1ac656",
+      "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
+      "url": "https://de.indeed.com/viewjob?jk=a13b535cd8c5c8d6",
+      "company": "POLARA",
+      "location": "Berlin, BE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "9c9b9bff630a0eb65ffc58b9",
+      "title": "ML Research Engineer (Audio)",
+      "url": "https://de.indeed.com/viewjob?jk=366f0a8286817e14",
+      "company": "ai-coustics",
+      "location": "Berlin, BE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "d79e2c1d25b67ac576826e4d",
+      "title": "AI Fullstack Developer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=6de328f27e0426d8",
+      "company": "Everlast Consulting GmbH",
+      "location": "Home Office",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "c3d347a4d32fbdef0f9ccd61",
       "title": "Dein Neustart mit KI-Kompetenz: Jetzt durchstarten (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=6d9dc80e0d0b41ec",
+      "url": "https://de.indeed.com/viewjob?jk=ee52550bc1e467f1",
       "company": "Syntex",
-      "location": "Nuremberg, BY",
+      "location": "Dortmund, NW",
       "description": "",
       "status": "review",
       "reasons": [
@@ -40,29 +238,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "17020bc98a500175da12ff60",
-      "title": "Quereinsteiger gesucht: Werde KI-Anwendungsberater:in (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=704e0d574afa07d7",
+      "id": "1f2cff5b72a22c39ccfa3470",
+      "title": "Quereinsteiger gesucht: Dein Neustart als Full Stack Entwickler mit KI (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=f73a8228a02a0d2d",
       "company": "Syntex",
-      "location": "Mannheim, BW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "80220ea90e1a32d7c3fc76a4",
-      "title": "Promotion - Physics-Informed AI for Hydraulic Systems in Operation",
-      "url": "https://de.indeed.com/viewjob?jk=cb36a36aa3f7ea2b",
-      "company": "Bosch",
-      "location": "Ulm, BW",
+      "location": "Hamburg, HH",
       "description": "",
       "status": "review",
       "reasons": [
