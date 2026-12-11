@@ -1,14 +1,14 @@
 {
-  "sha": "f2ec00107422273ee98e8d22f93db508b57145e0",
+  "sha": "ee6282b7bfa0e1381789ec51da062cf21362dd07",
   "rules_version": "4.2",
-  "generated_at": "2026-12-11T01:30:05.008674+00:00",
+  "generated_at": "2026-12-11T17:04:25.594246+00:00",
   "jobs": [
     {
-      "id": "70522c40b1cf0f77519e99cd",
-      "title": "Junior Data & AI Engineer m/w/d - remote - deutschlandweit",
-      "url": "https://www.linkedin.com/jobs/view/4498721968",
-      "company": "23DATA",
-      "location": "Berlin, Berlin",
+      "id": "ea1f683fcb0d820b96b7a3c8",
+      "title": "Middle AI/ML Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4499777968",
+      "company": "Jobgether",
+      "location": "Germany",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,11 +22,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "3ec1c26911e483f8e39708af",
-      "title": "AI Engineer – RAG and Retrieval (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=acc317a71439a2d7",
-      "company": "Qorelo",
-      "location": "Berlin, BE",
+      "id": "e934c9703334362ee6b11bff",
+      "title": "AI Engineer (m/f/d) Cybersecurity",
+      "url": "https://de.indeed.com/viewjob?jk=f15b663fce658aaf",
+      "company": "Danfoss",
+      "location": "Hamburg, HH",
       "description": "",
       "status": "review",
       "reasons": [
@@ -34,19 +34,35 @@
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [
-        "RAG"
-      ],
+      "skills_in_dataset": [],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "6e5328b52430a61a619d2ac2",
-      "title": "AI Engineer / AI Software Engineer (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=5a1d1e1c951ce9f5",
-      "company": "Deuba GmbH & Co. KG",
-      "location": "Merzig, SL",
+      "id": "834e09483cd2a52013b9cceb",
+      "title": "Post Market Surveillance Data Scientist (m/f/d)",
+      "url": "https://de.indeed.com/viewjob?jk=a4e1160e83c27f4b",
+      "company": "Olympus Corporation",
+      "location": "Hamburg, HH",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "cce3a80f475c808a8590d297",
+      "title": "AI Engineer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=34a9d180d49622cc",
+      "company": "Chemnitzer Verlag und Druck GmbH & Co. KG",
+      "location": "Chemnitz, SN",
       "description": "",
       "status": "review",
       "reasons": [
@@ -60,11 +76,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "122203ff20643d25a6726c95",
-      "title": "Industrial Data Scientist & AI Engineer (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=d5535557a20f8a45",
-      "company": "Magna International",
-      "location": "Meerane, SN",
+      "id": "d5853164dd923c0244fbfe0b",
+      "title": "Machine Learning & Data Engineer (m/w/d) – Sales Intelligence",
+      "url": "https://www.linkedin.com/jobs/view/4498770709",
+      "company": "Cordes & Graefe KG",
+      "location": "Stuhr, Lower Saxony",
       "description": "",
       "status": "review",
       "reasons": [
@@ -78,82 +94,10 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "149c63404621ccf3d4167382",
-      "title": "AI Scientist (w/m/x)",
-      "url": "https://www.linkedin.com/jobs/view/4493626445",
-      "company": "Douglas",
-      "location": "Düsseldorf, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "aa286f75beddf2ae18978b3b",
-      "title": "Expert Machine Learning Perception Engineer – Self-Driving",
-      "url": "https://www.linkedin.com/jobs/view/4500670575",
-      "company": "VINFAST",
-      "location": "Frankfurt, Hesse",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "8ad933c3b77cc0dacd91b16d",
-      "title": "AI Engineer bei HUB.KI (all genders)",
-      "url": "https://de.indeed.com/viewjob?jk=1b05b5e7cb0e2317",
-      "company": "JUST ADD AI GmbH",
-      "location": "Bremen, HB",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "34d535de9872996275db1537",
-      "title": "Data Scientist – Predictive Analytics im Health Data Lab (w/m/d)",
-      "url": "https://www.linkedin.com/jobs/view/4498322954",
-      "company": "GWQ ServicePlus AG",
-      "location": "Düsseldorf, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "27d6b7372171f59884a260c3",
-      "title": "AI/ML Engineer (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=9cad740b45f4a326",
-      "company": "Particula",
+      "id": "a21232d3b3d3afad80f14d3f",
+      "title": "Security Architect, Applied AI",
+      "url": "https://de.indeed.com/viewjob?jk=bbbbb5578b5614a0",
+      "company": "Anthropic",
       "location": "Munich, BY",
       "description": "",
       "status": "review",
@@ -168,11 +112,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "3d1e47afba94fd1bd1b3ca2a",
-      "title": "AI Workflow Engineer (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=43c84ab6022ca138",
-      "company": "Nexus Gruppe",
-      "location": "Hamburg, HH",
+      "id": "9e0d259de155a2af4ea4d2d3",
+      "title": "Junior Consultant - AI Solutions (m/w/d) für CENTO AI",
+      "url": "https://de.indeed.com/viewjob?jk=2c62e0351ddcb7cb",
+      "company": "ALEX & GROSS",
+      "location": "Mannheim, BW",
       "description": "",
       "status": "review",
       "reasons": [
@@ -186,11 +130,119 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "d16d71f01ff7f8e25fd73726",
-      "title": "Quereinsteiger gesucht: Werde KI-Anwendungsberater:in (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=7daf977a44a67afb",
-      "company": "Bildung für Morgen College",
-      "location": "Mülheim an der Ruhr, NW",
+      "id": "918abf9de3d54a9b0859c67b",
+      "title": "Full-Stack AI Developer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=91d9bc2d2407849d",
+      "company": "SCAILE TECHNOLOGIES GmbH",
+      "location": "Munich, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "4971bc2ee967439f1f9e73c5",
+      "title": "Machine Learning Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4497455898",
+      "company": "Understanding Recruitment",
+      "location": "Berlin",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "416b0470a2d39fe5e452b15c",
+      "title": "Trainee AI in Commercial (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4499246163",
+      "company": "Brenntag",
+      "location": "Essen, North Rhine-Westphalia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "a7da1ae699c64213e4e1aa86",
+      "title": "Trainee AI in Finance (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4499242324",
+      "company": "Brenntag",
+      "location": "Essen, North Rhine-Westphalia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "1ac5935e82fcdf4ce5c8685c",
+      "title": "AI First Digital Marketing Manager (SEM & Branded SEM)",
+      "url": "https://careers.trivago.com/apply/8968537002.?gh_jid=8968537002",
+      "company": "Trivago",
+      "location": "Düsseldorf",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "employer custom domain; official ownership not validated"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "6e6bc1e12c1a3534fbe4b8f5",
+      "title": "AI Systems Engineer, Edge Deployment",
+      "url": "https://de.indeed.com/viewjob?jk=db5c0a394081154f",
+      "company": "RooflineAI GmbH",
+      "location": "Cologne, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "c09d4bee326698447ffe22f8",
+      "title": "Consultant Data & AI Business Analyst",
+      "url": "https://de.indeed.com/viewjob?jk=164f6c8843f7010e",
+      "company": "Qunis GmbH",
+      "location": "Home Office",
       "description": "",
       "status": "review",
       "reasons": [
@@ -204,28 +256,10 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "80b3d268a726db605762c71e",
-      "title": "Quereinsteiger gesucht: Werde KI-Workflow-Spezialist:in (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=519eb43e5fa5b1b9",
-      "company": "Bildung für Morgen College",
-      "location": "Freiburg, BW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "66763e2595e3af9b3bcfd4b9",
-      "title": "Technical Co-Founder / CTO – AI for Healthcare",
-      "url": "https://de.indeed.com/viewjob?jk=f8d379ec92f8ac2a",
-      "company": "Founders Factory",
+      "id": "83200c25455aaffdc237c6bd",
+      "title": "SALESFORCE AI BUSINESS ANALYST (M/W/D)",
+      "url": "https://de.indeed.com/viewjob?jk=38f5f2fa38ce9876",
+      "company": "REPLY",
       "location": "Berlin, BE",
       "description": "",
       "status": "review",
@@ -240,11 +274,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "d92369ee45af30f2b22fe11b",
-      "title": "AI Experience Manager (m/f/d)",
-      "url": "https://de.indeed.com/viewjob?jk=58dc5af6e5414678",
-      "company": "Riverty",
-      "location": "Verl, NW",
+      "id": "1a932e2fbec6b237daf58f76",
+      "title": "Quereinsteiger gesucht: Dein Neustart als Full Stack Entwickler mit KI (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=c715d4b26e4b21e6",
+      "company": "Bildung für Morgen Training",
+      "location": "Ingolstadt, BY",
       "description": "",
       "status": "review",
       "reasons": [
@@ -258,29 +292,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "f27f741787aca96a7e35abdd",
-      "title": "Gestalte digitale Produkte mit KI – Dein Einstieg ins UX/UI Design (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=24defde6877c338f",
+      "id": "af3c970fc85000262594390a",
+      "title": "Werde Digital Product Creator mit KI (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=6593eb429981fb9d",
       "company": "Bildung für Morgen Training",
-      "location": "Stuttgart, BW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "8ff7639b2113aec389f27e20",
-      "title": "Frontend Development mit KI – auch für Quereinsteiger (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=ceb88521ae06cd16",
-      "company": "Bildung für Morgen Training",
-      "location": "Esslingen, BW",
+      "location": "Görlitz, SN",
       "description": "",
       "status": "review",
       "reasons": [
@@ -294,16 +310,16 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "dd111c2d46fa53d0db6df07a",
-      "title": "Wissenschaftliche:r Mitarbeiter:in – KI, Robotik & Automatisierung im Blechprototyping/-produktion",
-      "url": "https://de.indeed.com/viewjob?jk=ea928299e74b59fb",
-      "company": "ISEM – Institut für Smarte Entwicklung und Maschinenelemente",
-      "location": "Hamburg-Harburg, HH",
+      "id": "bba6a247fa19af6effdac969",
+      "title": "Starte deine Karriere in der digitalen Produktentwicklung mit KI (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=936c7558d6c4d28a",
+      "company": "Bildung für Morgen Training",
+      "location": "Sindelfingen, BW",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -312,11 +328,29 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "e22ab837cb818270b6960fc8",
-      "title": "Studentische Hilfskraft (m/w/d) KI-Campus",
-      "url": "https://de.indeed.com/viewjob?jk=16b60c5b7645c89d",
-      "company": "Stifterverband für die Deutsche Wissenschaft",
-      "location": "Berlin, BE",
+      "id": "2c936dd094e96258ad16bd03",
+      "title": "Mit KI in die IT: Dein Neustart als Full Stack Entwickler (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=96d33e384c05850a",
+      "company": "Bildung für Morgen Training",
+      "location": "Marl, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "05c2e2f06a0f7f156ef07a8d",
+      "title": "Project Manager – IT & AI Projects",
+      "url": "https://www.linkedin.com/jobs/view/4497958298",
+      "company": "XALT",
+      "location": "Munich, Bavaria",
       "description": "",
       "status": "review",
       "reasons": [
