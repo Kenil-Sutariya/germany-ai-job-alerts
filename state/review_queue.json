@@ -1,56 +1,18 @@
 {
-  "sha": "50d9d69014258ae3ef30e1532e72951e29c57804",
+  "sha": "dfe8b8bb8d31fb59280d966eb0f3ed256125c263",
   "rules_version": "4.2",
-  "generated_at": "2026-12-13T13:51:27.939650+00:00",
+  "generated_at": "2026-12-14T04:42:41.162711+00:00",
   "jobs": [
     {
-      "id": "c9ea5b14a225ef12abcf20e8",
-      "title": "AI Engineer Agentic Platform (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=4e78c07b433c3851",
-      "company": "AXA Germany",
-      "location": "Cologne, NW",
+      "id": "778150696c53ea87ee44f05a",
+      "title": "Software Engineer, Voice AI / Backend",
+      "url": "https://de.indeed.com/viewjob?jk=2d4ff9e02743d4cd",
+      "company": "CLERA",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "7174eaa3f485be3f5008a185",
-      "title": "Machine Learning Engineer (Production AI)",
-      "url": "https://www.linkedin.com/jobs/view/4499578053",
-      "company": "Simi Reality Motion Systems",
-      "location": "Unterschleißheim, Bavaria",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "9d3611d868caf7167dab8d65",
-      "title": "AI ML Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4499168663",
-      "company": "Code Compass 🧭",
-      "location": "Hamburg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
+        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -60,11 +22,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "1d77b26e28bde38ce5bb82fc",
-      "title": "KI- und Datenplattform-Engineer (DevOps) (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=4335780c1cb65dca",
-      "company": "E.GRUPPE GmbH",
-      "location": "Rheinau, BW",
+      "id": "454b11f337cb6449ae20b00d",
+      "title": "Softwareentwickler (m/w/d) für KI & Automatisierung - in Essen",
+      "url": "https://de.indeed.com/viewjob?jk=699d0ef6490ff3c7",
+      "company": "KB Marketing GmbH",
+      "location": "Mülheim an der Ruhr, NW",
       "description": "",
       "status": "review",
       "reasons": [
@@ -78,11 +40,119 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "027fb1deccf1d6ec73ea6a53",
-      "title": "IT-Spezialist*in - ERP, PHP & KI (w/m/d)",
-      "url": "https://de.indeed.com/viewjob?jk=feacd5b382e5734a",
-      "company": "Salvus Mineralbrunnen GmbH",
-      "location": "Emsdetten, NW",
+      "id": "9678ede822988050cb18b803",
+      "title": "Softwareentwickler (m/w/d) für KI & Automatisierung - in Essen",
+      "url": "https://de.indeed.com/viewjob?jk=56f3a674222a9d98",
+      "company": "KB Marketing GmbH",
+      "location": "Gladbeck, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "1dfeafd2eb9fd8e1fd32fbb7",
+      "title": "Agile Coach – Prozessoptimierung & KI (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4499902588",
+      "company": "Creditreform Group",
+      "location": "Neuss, North Rhine-Westphalia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "612b397ef2f2e5321584ea1c",
+      "title": "AI-First Frontend Engineer (w/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=2726dcdda9b2e0ad",
+      "company": "smartclip Europe GmbH",
+      "location": "Berlin, BE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "a890ce6039144f8789df0bde",
+      "title": "Quereinsteiger gesucht: Werde Frontend Developer mit KI (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=d029b8ecda5f0582",
+      "company": "Bildung für Morgen Training",
+      "location": "Berlin, BE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "c48eb8abdf37f67490c88c00",
+      "title": "Frontend Development mit KI – auch für Quereinsteiger (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=a5579833be2aa62a",
+      "company": "Bildung für Morgen Training",
+      "location": "Kempten (Allgäu), BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "be3827ef5f3ef817f6eb9b9a",
+      "title": "Quereinsteiger gesucht: Dein Neustart als Full Stack Entwickler mit KI (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=68d872d3690aa295",
+      "company": "Bildung für Morgen Training",
+      "location": "Hamburg, HH",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "d6bfaaa3c07afff8a707a8e7",
+      "title": "Gestalte digitale Produkte mit KI – Dein Einstieg ins UX/UI Design (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=3d39dfd9e4c69862",
+      "company": "Bildung für Morgen Training",
+      "location": "Ludwigshafen am Rhein, RP",
       "description": "",
       "status": "review",
       "reasons": [
