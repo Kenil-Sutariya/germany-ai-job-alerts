@@ -1,34 +1,14 @@
 {
-  "sha": "379784ab784fe5d67cd1ceae3617f29391230aed",
+  "sha": "9d544ce7a15513939ab910c027fbcc8cb97265f7",
   "rules_version": "4.2",
-  "generated_at": "2026-12-18T07:13:39.112001+00:00",
+  "generated_at": "2026-12-18T13:57:32.200083+00:00",
   "jobs": [
     {
-      "id": "5b23660ad264f1df14b937d9",
-      "title": "(Junior) Machine Learning Engineer AI Forecasting (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4502351925",
-      "company": "Schwarz Digits",
-      "location": "Bad Friedrichshall, Baden-Württemberg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "Forecasting"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "feb530db8e308b4ed841d5ad",
-      "title": "(Junior) AI Engineer (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4501985611",
-      "company": "rwQUANTICAL",
-      "location": "Düsseldorf, North Rhine-Westphalia",
+      "id": "bf5b609dd5218789ad0ade59",
+      "title": "Associate MLOps Engineer (d/f/m)",
+      "url": "https://www.linkedin.com/jobs/view/4503964742",
+      "company": "DHL Data & AI",
+      "location": "Bonn, North Rhine-Westphalia",
       "description": "",
       "status": "review",
       "reasons": [
@@ -42,11 +22,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "0c3198fba4414667a5289309",
-      "title": "Machine Learning Engineer for AI Engines",
-      "url": "https://www.linkedin.com/jobs/view/4502919132",
-      "company": "Jobgether",
-      "location": "Germany",
+      "id": "69d2cb5c5ae423d32c56a9fa",
+      "title": "Junior AI Specialist",
+      "url": "https://www.linkedin.com/jobs/view/4503475454",
+      "company": "Hyra",
+      "location": "Munich, Bavaria",
       "description": "",
       "status": "review",
       "reasons": [
@@ -60,89 +40,35 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "f50c3a6aff577812ab3aae4f",
-      "title": "Machine Learning Engineer (m/f/d)",
-      "url": "https://www.linkedin.com/jobs/view/4502915253",
-      "company": "Jobgether",
-      "location": "Germany",
+      "id": "20768dd922375df02d50b5b7",
+      "title": "Product Manager (LLM Curated Data Products)",
+      "url": "https://www.linkedin.com/jobs/view/4503793316",
+      "company": "Flatiron Health",
+      "location": "Berlin Metropolitan Area",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "69cbab1d61e9077f303fb52a",
-      "title": "Machine Learning Engineer for AI Engines",
-      "url": "https://www.linkedin.com/jobs/view/4502449372",
-      "company": "Qonto",
-      "location": "Berlin, Berlin",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "d3e782b166339535d2db7746",
-      "title": "AI Software Engineer / Agentic Developer (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=bb5021204ff5c3c1",
-      "company": "Grouplink Holding GmbH",
-      "location": "Bremen, HB",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [
-        "AI Agents"
+        "LLM"
       ],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "8c01129a68fbbd044fb222ea",
-      "title": "AI Implementation Consultant - DACH",
-      "url": "https://de.indeed.com/viewjob?jk=1a4cdbad57a987c8",
-      "company": "Donna",
-      "location": "Berlin, BE",
+      "id": "c60c95e99c7e6319a3b546cc",
+      "title": "Data Scientist / ML Engineer (m/w/d) – Flotten- & Maschinendaten",
+      "url": "https://de.indeed.com/viewjob?jk=73825cfb81dc69c4",
+      "company": "Wirtgen Group",
+      "location": "Windhagen, RP",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "ee2c0ad427f39af2987d7673",
-      "title": "AI Tools & Automation Engineer (all genders)",
-      "url": "https://de.indeed.com/viewjob?jk=d2d8d17b17a5659f",
-      "company": "eRC System",
-      "location": "Ottobrunn, BY",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
+        "AI/ML primary title",
         "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
@@ -152,9 +78,27 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "a611287d6e661a4862c701c7",
-      "title": "Digital Product Manager AI Technologies (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4503729056",
+      "id": "7c16f6b07453042095bba20b",
+      "title": "Data Scientist AI (d/f/m)",
+      "url": "https://www.linkedin.com/jobs/view/4503492836",
+      "company": "DHL Data & AI",
+      "location": "Bonn, North Rhine-Westphalia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "ec6aebcd2fbef6f1b22812b2",
+      "title": "(Associate) AI Product Manager (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4503716666",
       "company": "Arthrex GmbH",
       "location": "Munich, Bavaria",
       "description": "",
@@ -170,33 +114,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "ad70bf5eee01dac92d42e57d",
-      "title": "Wissenschaftliche/r Mitarbeiter/in (m/w/d) - KI-Forschung im Projekt KISENO",
-      "url": "https://www.linkedin.com/jobs/view/4503786151",
-      "company": "Universität Rostock",
-      "location": "Rostock, Mecklenburg-West Pomerania",
+      "id": "058c2cbf8274b97fedc40b1b",
+      "title": "Junior Full Stack Engineer - Backend & AI (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4503405017",
+      "company": "Capgemini",
+      "location": "Berlin, Berlin",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "2de13a534712718425c59289",
-      "title": "Software Engineer: Fullstack & AI (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4500748187",
-      "company": "Doctario",
-      "location": "Munich, Bavaria",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -206,16 +132,178 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "90c29a9c172f3f45498ca1b2",
-      "title": "Project Manager – Enterprise Software & Workflow (m/w/d) | AI experienced",
-      "url": "https://www.linkedin.com/jobs/view/4500706890",
-      "company": "Scopevisio AG",
-      "location": "Wuppertal, North Rhine-Westphalia",
+      "id": "f0fc853f90cb6653b0cfbc5d",
+      "title": "Data Scientist mit Beratungskompetenz",
+      "url": "https://www.linkedin.com/jobs/view/4502156480",
+      "company": "HASE & IGEL GmbH",
+      "location": "Oldenburg, Lower Saxony",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "da7dbea7d014b612c75625a7",
+      "title": "Data Scientist für analytisches CRM und datengestützte Potenziale (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4500721122",
+      "company": "R+V Versicherung",
+      "location": "Wiesbaden, Hesse",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "83eef194bdab1d35f4c35d73",
+      "title": "Data Scientist (m/w/d) Engineering",
+      "url": "https://www.linkedin.com/jobs/view/4501990482",
+      "company": "Tintschl Unternehmensgruppe",
+      "location": "Greater Munich Metropolitan Area",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "9391d8703f82408509589205",
+      "title": "PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems",
+      "url": "https://de.indeed.com/viewjob?jk=6c8b9f34069cd5ea",
+      "company": "Bosch",
+      "location": "Renningen, BW",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
         "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "c8deecf689ae7a989543c130",
+      "title": "PhD Position in AI-Driven Imaging Biomarkers & Clinical Translation (m/f/d)",
+      "url": "https://de.indeed.com/viewjob?jk=d8039b87ca57b028",
+      "company": "Universitätsklinikum Erlangen",
+      "location": "Erlangen, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "02a4b45f9451e181eb7abf84",
+      "title": "PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems",
+      "url": "https://www.linkedin.com/jobs/view/4502924631",
+      "company": "Bosch",
+      "location": "Renningen, Baden-Württemberg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "0254aa3202af79b2f10ec93c",
+      "title": "PhD – Ganzheitliche erklärbare KI für multimodale medizinische Diagnosesysteme (w/m/div.)",
+      "url": "https://www.linkedin.com/jobs/view/4502916884",
+      "company": "Bosch",
+      "location": "Renningen, Baden-Württemberg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "254504c3d300d1dd52041e30",
+      "title": "Consultant Digitalisierung, KI & Business Solutions (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=7f38290218ddca7c",
+      "company": "THH",
+      "location": "Norderstedt, SH",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "7947cb4887e5414236d313d6",
+      "title": "AI Tools & Automation Engineer (all genders)",
+      "url": "https://www.linkedin.com/jobs/view/4501671015",
+      "company": "ERC System",
+      "location": "Ottobrunn, Bavaria",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "204c4053a6a1b3641088a7c5",
+      "title": "Softwareentwickler (m/w/d) für KI & Automatisierung",
+      "url": "https://www.linkedin.com/jobs/view/4501774754",
+      "company": "Mittelstand-Recruiter",
+      "location": "Essen, North Rhine-Westphalia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
