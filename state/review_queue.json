@@ -1,14 +1,14 @@
 {
-  "sha": "d4e70c8bc21a5acd7d64e0c95aae69542a92e065",
+  "sha": "da8a1307afda257d8f5b6614e89cfef963007a79",
   "rules_version": "4.2",
-  "generated_at": "2026-12-19T12:55:57.040371+00:00",
+  "generated_at": "2026-12-19T17:28:18.372706+00:00",
   "jobs": [
     {
-      "id": "d02e8ba1c843563e86f7035d",
-      "title": "Junior Hybrid Cloud & Agentic AI Analyst (all genders)",
-      "url": "https://www.linkedin.com/jobs/view/4503314240",
-      "company": "Accenture DACH",
-      "location": "Kronberg, Hesse",
+      "id": "bc0f9cf1b561915cc840fc5a",
+      "title": "Research Associate (all genders) - Deep Learning for Dialogue Enhancement",
+      "url": "https://www.linkedin.com/jobs/view/4503077833",
+      "company": "Fraunhofer IIS",
+      "location": "Erlangen, Bavaria",
       "description": "",
       "status": "review",
       "reasons": [
@@ -16,19 +16,37 @@
         "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "aa2dd3fe01fc1947a7730e1f",
+      "title": "ML Engineer / MLOps – Kubernetes-Betrieb und ML-Modelle in Produktion, Python (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4500393159",
+      "company": "RockstarDevelopers GmbH",
+      "location": "Germany",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
       "skills_in_dataset": [
-        "AI Agents"
+        "Python"
       ],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "963022f69e6af28fcde0671d",
-      "title": "Data Scientist MDOCore Datalake (w/m/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504193673",
-      "company": "HENSOLDT",
-      "location": "Ulm, Baden-Württemberg",
+      "id": "acebb4273ed5cf4190df6120",
+      "title": "Data Scientist (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4502584859",
+      "company": "GENO Broker GmbH",
+      "location": "Frankfurt, Hesse",
       "description": "",
       "status": "review",
       "reasons": [
@@ -42,11 +60,137 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "788fd183b74d5fc4d45eb2a1",
-      "title": "Research Engineer — Agentic Audio ML Workflows",
-      "url": "https://www.linkedin.com/jobs/view/4504189245",
-      "company": "Bose Corporation",
-      "location": "Berlin, Berlin",
+      "id": "eac358d04266e65508939904",
+      "title": "Computer Vision Engineer (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4503970250",
+      "company": "BAUMLINK",
+      "location": "Greater Bielefeld Area",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "fe0211c54ec3f7439e3b62d0",
+      "title": "Data Scientist / ML Engineer (m/w/d) – Flotten- & Maschinendaten",
+      "url": "https://www.linkedin.com/jobs/view/4502033962",
+      "company": "Wirtgen GmbH",
+      "location": "Windhagen, Rhineland-Palatinate",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "e42faa7aaadb0044acd06f5c",
+      "title": "Data Scientist / ML Engineer (m/w/d) – Flotten- & Maschinendaten",
+      "url": "https://www.linkedin.com/jobs/view/4503279905",
+      "company": "WIRTGEN GROUP",
+      "location": "Windhagen, Rhineland-Palatinate",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "510b68a2f9907b84bcce660b",
+      "title": "Data & AI Engineer – Databricks (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4502618311",
+      "company": "Obungi",
+      "location": "Lunenburg, Lower Saxony",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "2f1a86870d85adad9a5b5da9",
+      "title": "Artificial Intelligence Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4500314953",
+      "company": "AI Futures",
+      "location": "Berlin",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "f3cc6e257b5f064046f711d3",
+      "title": "AI & ML Engineer (m/w/d)*",
+      "url": "https://www.linkedin.com/jobs/view/4502574590",
+      "company": "SCHOTT",
+      "location": "Mainz, Rhineland-Palatinate",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "e148a888b2aaaa4c62a34fcd",
+      "title": "AIML Engineer, AI for Science",
+      "url": "https://www.linkedin.com/jobs/view/4423655084",
+      "company": "GSK",
+      "location": "Heidelberg, Baden-Württemberg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "46fc442f2a428a0c03246772",
+      "title": "AI & Software Engineer (w/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=a4e82c4356c45b57",
+      "company": "BKW Management AG",
+      "location": "Munich, BY",
       "description": "",
       "status": "review",
       "reasons": [
@@ -54,9 +198,25 @@
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [
-        "AI Agents"
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "1f27de20eaebf039ee957de8",
+      "title": "AI & Software Engineer (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4502662577",
+      "company": "BKW Engineering",
+      "location": "Greater Munich Metropolitan Area",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
       ],
+      "skills_in_dataset": [],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
