@@ -1,50 +1,14 @@
 {
-  "sha": "d148909ad5613e8975a94bc90b1240c7966961ad",
+  "sha": "d4e70c8bc21a5acd7d64e0c95aae69542a92e065",
   "rules_version": "4.2",
-  "generated_at": "2026-12-19T06:54:40.231405+00:00",
+  "generated_at": "2026-12-19T12:55:57.040371+00:00",
   "jobs": [
     {
-      "id": "70f45fec712e3594c9030f49",
-      "title": "(Junior) Data Scientist (all gender)",
-      "url": "https://de.indeed.com/viewjob?jk=4caa41c24d994baf",
-      "company": "Havas Group",
-      "location": "Düsseldorf, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "7771e2a63d85c5ebc1d410cf",
-      "title": "(Junior) Data Scientist (all gender) mit Schwerpunkt UI/UX",
-      "url": "https://de.indeed.com/viewjob?jk=c24a60536722ef18",
-      "company": "Havas Group",
-      "location": "Düsseldorf, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "6ffce384acce78a72c64bfeb",
-      "title": "Search & ML Data Scientists - 100% remote, ASAP, 12+ months",
-      "url": "https://de.indeed.com/viewjob?jk=a90a3f7a35d75df0",
-      "company": "wynwood tech LLC",
-      "location": "Home Office",
+      "id": "d02e8ba1c843563e86f7035d",
+      "title": "Junior Hybrid Cloud & Agentic AI Analyst (all genders)",
+      "url": "https://www.linkedin.com/jobs/view/4503314240",
+      "company": "Accenture DACH",
+      "location": "Kronberg, Hesse",
       "description": "",
       "status": "review",
       "reasons": [
@@ -52,17 +16,19 @@
         "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "e3af7288b27f47c80abedec5",
-      "title": "784 - Search & ML Data Scientist",
-      "url": "https://de.indeed.com/viewjob?jk=822253cde26975ce",
-      "company": "wynwood tech LLC",
-      "location": "Berlin, BE",
+      "id": "963022f69e6af28fcde0671d",
+      "title": "Data Scientist MDOCore Datalake (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4504193673",
+      "company": "HENSOLDT",
+      "location": "Ulm, Baden-Württemberg",
       "description": "",
       "status": "review",
       "reasons": [
@@ -76,37 +42,21 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "5b1c2aad3f84a051129c26d0",
-      "title": "International Trainee (m/f/d) - Marketing & AI Transformation (Global Career Starter Program)",
-      "url": "https://www.linkedin.com/jobs/view/4503493286",
-      "company": "MAHLE",
-      "location": "Schorndorf, Baden-Württemberg",
+      "id": "788fd183b74d5fc4d45eb2a1",
+      "title": "Research Engineer — Agentic Audio ML Workflows",
+      "url": "https://www.linkedin.com/jobs/view/4504189245",
+      "company": "Bose Corporation",
+      "location": "Berlin, Berlin",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "eff88d8de41cccf84a7aa746",
-      "title": "Wissenschaftliche Mitarbeiterin oder wissenschaftlicher Mitarbeiter (w/m/d) für das Gebiet KI-Plattformen und Citizen Development in Lehre und Verwaltung",
-      "url": "https://www.linkedin.com/jobs/view/4502576234",
-      "company": "Hochschule Neu-Ulm",
-      "location": "Neu Ulm, Bavaria",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
+        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
