@@ -1,6 +1,45 @@
 {
-  "sha": "5173771a58d933bbcab5d9441c7a01d7c66a1145",
+  "sha": "335ecc88c890a11bd7c695d919631027395d2a42",
   "rules_version": "4.2",
-  "generated_at": "2026-12-20T14:06:05.831781+00:00",
-  "jobs": []
+  "generated_at": "2026-12-20T18:18:49.732155+00:00",
+  "jobs": [
+    {
+      "id": "8fa66567d85dcfe9e4ede862",
+      "title": "Founding Geospatial Data Scientist (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4502817501",
+      "company": "Soyle",
+      "location": "Hanover, Lower Saxony",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "3caca1191bdb66eaf62627cc",
+      "title": "Research Engineer — Agentic Audio ML Workflows",
+      "url": "https://www.linkedin.com/jobs/view/4504512355",
+      "company": "Bose Corporation",
+      "location": "Berlin, Berlin",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    }
+  ]
 }
