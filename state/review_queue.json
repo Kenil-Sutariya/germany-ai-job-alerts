@@ -1,68 +1,14 @@
 {
-  "sha": "f5b9ba51230a8b24fc63f7c03fc2851c10de49e9",
+  "sha": "00a85d81e1ad6d44170e97741d327713d13d6a26",
   "rules_version": "4.2",
-  "generated_at": "2026-12-19T23:21:02.003050+00:00",
+  "generated_at": "2026-12-20T07:55:33.305189+00:00",
   "jobs": [
     {
-      "id": "fc69be9b6db50f17dceb21b6",
-      "title": "(Junior) Data Scientist (all gender)",
-      "url": "https://www.linkedin.com/jobs/view/4503999934",
-      "company": "Havas Media Germany",
-      "location": "Düsseldorf, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "8b4b0c8534d6778798b10c82",
-      "title": "(Junior) Data Scientist (all gender)",
-      "url": "https://www.linkedin.com/jobs/view/4502538228",
-      "company": "Havas Media Germany",
-      "location": "Düsseldorf, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "91859e475bae27d055346632",
-      "title": "Data Scientist (m/w/d) – Anomalieerkennung für Recyclinganlagen",
-      "url": "https://www.linkedin.com/jobs/view/4502091548",
-      "company": "Eggersmann Gruppe GmbH & Co. KG",
-      "location": "Aachen, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "d0cac5b043129ad789007989",
-      "title": "Data Scientist / Analyst prüfungsnahe Beratung (Financial Services) (w/m/d)",
-      "url": "https://www.linkedin.com/jobs/view/4502944069",
-      "company": "EY",
-      "location": "Eschborn, Hesse",
+      "id": "c3532c5a1f3f4ad840b022ea",
+      "title": "Wissenschaftliche*r Mitarbeiter*in im Bereich Weiterbildung zu Cybersicherheit mit LLM",
+      "url": "https://www.linkedin.com/jobs/view/4502921946",
+      "company": "Fraunhofer IOSB",
+      "location": "Lemgo, North Rhine-Westphalia",
       "description": "",
       "status": "review",
       "reasons": [
@@ -70,35 +16,19 @@
         "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "18a3c644a528b2f524154d1f",
-      "title": "Data Scientist (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4503077022",
-      "company": "BwFuhrparkService GmbH",
-      "location": "Siegburg, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
+      "skills_in_dataset": [
+        "LLM"
       ],
-      "skills_in_dataset": [],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "a33875f8b2b71781a60c1695",
-      "title": "Data Scientist (m/f/d) - Fixed-term Cover (12 Months)",
-      "url": "https://www.linkedin.com/jobs/view/4503074063",
-      "company": "CLARK",
-      "location": "Berlin, Berlin",
+      "id": "fd3eea9106572a41ca3924ff",
+      "title": "Data Scientist Karten & Payment (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4504370956",
+      "company": "Finanz Informatik",
+      "location": "Frankfurt, Hesse",
       "description": "",
       "status": "review",
       "reasons": [
@@ -112,87 +42,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "586e6edc5044a03f50ef1ee0",
-      "title": "Data Scientist (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4500300975",
-      "company": "SMA Solar",
-      "location": "Kassel, Hesse",
+      "id": "2ff15f9a87969b2fe0f21cd1",
+      "title": "Machine Learning Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4503385255",
+      "company": "Talemexa",
+      "location": "Germany",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "2baaa62e678f2013073a8f9f",
-      "title": "Data Scientist Engineering (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4500301464",
-      "company": "Actana Consulting Services GmbH",
-      "location": "Munich, Bavaria",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "a8bca2ed28821f2a9cf08c6d",
-      "title": "Wissenschaftliche*r Mitarbeiter*in (Postdoc) für Digitale Narratologie und KI – Data Steward",
-      "url": "https://de.indeed.com/viewjob?jk=0b8cb3b58ac255fa",
-      "company": "Rheinische Friedrich-Wilhelms-Universität Bonn",
-      "location": "Bonn, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "4c9ba07d91f8cd1dbe6556c1",
-      "title": "AI & Data Science Analyst (all genders)",
-      "url": "https://www.linkedin.com/jobs/view/4501865005",
-      "company": "Accenture DACH",
-      "location": "Berlin, Berlin",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "2897ff8e7c3661c38f122718",
-      "title": "Softwareentwickler (m/w/d) für KI & Automatisierung",
-      "url": "https://de.indeed.com/viewjob?jk=c181980afafe27f6",
-      "company": "KB Marketing GmbH",
-      "location": "Essen, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
