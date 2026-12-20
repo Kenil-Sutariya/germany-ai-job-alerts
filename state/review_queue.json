@@ -1,63 +1,6 @@
 {
-  "sha": "00a85d81e1ad6d44170e97741d327713d13d6a26",
+  "sha": "5173771a58d933bbcab5d9441c7a01d7c66a1145",
   "rules_version": "4.2",
-  "generated_at": "2026-12-20T07:55:33.305189+00:00",
-  "jobs": [
-    {
-      "id": "c3532c5a1f3f4ad840b022ea",
-      "title": "Wissenschaftliche*r Mitarbeiter*in im Bereich Weiterbildung zu Cybersicherheit mit LLM",
-      "url": "https://www.linkedin.com/jobs/view/4502921946",
-      "company": "Fraunhofer IOSB",
-      "location": "Lemgo, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "LLM"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "fd3eea9106572a41ca3924ff",
-      "title": "Data Scientist Karten & Payment (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504370956",
-      "company": "Finanz Informatik",
-      "location": "Frankfurt, Hesse",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "2ff15f9a87969b2fe0f21cd1",
-      "title": "Machine Learning Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4503385255",
-      "company": "Talemexa",
-      "location": "Germany",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    }
-  ]
+  "generated_at": "2026-12-20T14:06:05.831781+00:00",
+  "jobs": []
 }
