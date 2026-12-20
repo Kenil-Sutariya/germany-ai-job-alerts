@@ -1,19 +1,19 @@
 {
-  "sha": "335ecc88c890a11bd7c695d919631027395d2a42",
+  "sha": "ff9308eb9830f86a99bcbc9854d0b551a8c2a254",
   "rules_version": "4.2",
-  "generated_at": "2026-12-20T18:18:49.732155+00:00",
+  "generated_at": "2026-12-20T21:47:02.234899+00:00",
   "jobs": [
     {
-      "id": "8fa66567d85dcfe9e4ede862",
-      "title": "Founding Geospatial Data Scientist (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4502817501",
-      "company": "Soyle",
-      "location": "Hanover, Lower Saxony",
+      "id": "ce5991eab68be204b2f69e2f",
+      "title": "AI ML Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4502823754",
+      "company": "Code Compass 🧭",
+      "location": "Hamburg",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -22,21 +22,19 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "3caca1191bdb66eaf62627cc",
-      "title": "Research Engineer — Agentic Audio ML Workflows",
-      "url": "https://www.linkedin.com/jobs/view/4504512355",
-      "company": "Bose Corporation",
-      "location": "Berlin, Berlin",
+      "id": "6680a164ce8c441051c9864b",
+      "title": "Coding Expert, AI Code Reviewer",
+      "url": "https://de.indeed.com/viewjob?jk=66da124e2f8b84ca",
+      "company": "Clera US",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "related role with AI evidence in title; description needed",
+        "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
+      "skills_in_dataset": [],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
