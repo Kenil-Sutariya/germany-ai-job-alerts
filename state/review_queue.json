@@ -1,14 +1,104 @@
 {
-  "sha": "805bdcb8959f2c4c2db4e7917c3b6c14754e47d6",
+  "sha": "9ce4e6483f21a4a28026772976bf385dc7682600",
   "rules_version": "4.2",
-  "generated_at": "2026-12-21T06:28:32.503034+00:00",
+  "generated_at": "2026-12-21T16:01:35.975661+00:00",
   "jobs": [
     {
-      "id": "8f24166a226f34ac7d1e9f0b",
-      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "url": "https://de.indeed.com/viewjob?jk=738fd1bd89c92148",
-      "company": "notara",
-      "location": "Berlin, BE",
+      "id": "f1f2d7c0ff9056e6d38908aa",
+      "title": "KI-Entwickler / AI Engineer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=ad8e59873ca75e7b",
+      "company": "A.B.S. Global Factoring AG",
+      "location": "Wiesbaden, HE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "fb11c245072baea3324beb19",
+      "title": "Wissenschaftliche/r Mitarbeiter/in (m/w/d) - Maschinelles Lernen für Umweltdaten",
+      "url": "https://de.indeed.com/viewjob?jk=c184481fb82bdc4b",
+      "company": "Universität Rostock",
+      "location": "Rostock, MV",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "559ea6ede4c6485a7c0bb813",
+      "title": "Wissenschaftliche Mitarbeiterin/ wissenschaftlicher Mitarbeiter (m/w/d) am Center for Responsible Artificial Intelligence (CRAI) - Projekt GeoMMCorpus+Eval - Forschungsgruppe Leidner 26/73",
+      "url": "https://de.indeed.com/viewjob?jk=6c1686bc62343873",
+      "company": "Hochschule für angewandte Wissenschaften Coburg",
+      "location": "Coburg, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "1574b6cdd86f79e49e2086e5",
+      "title": "Junior Specialist Automation & AI (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4502822509",
+      "company": "TecTake GmbH",
+      "location": "Höchberg, Bavaria",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "bce6f2732dcbb1deb42c5ddc",
+      "title": "Junior Marketing Manager Retail (m/w/d) – KI-first",
+      "url": "https://www.linkedin.com/jobs/view/4503201746",
+      "company": "Kabs",
+      "location": "Hamburg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "d19cda1d8093e05cea5010bf",
+      "title": "Automation Engineer - Cloud & AI (w/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=46a12eb6c7782b7b",
+      "company": "Netfonds AG",
+      "location": "Hamburg, HH",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,15 +112,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "3eb174d34c834e58447a2258",
-      "title": "AI Engineer (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504355560",
-      "company": "CONSUST",
-      "location": "Germany",
+      "id": "a72973db1b3eb67555d4e352",
+      "title": "Wissenschaftliche Mitarbeiterin / Wissenschaftlicher Mitarbeiter (m/w/d) im Bereich KI-gestützte Erkennung von Einsatzfahrzeugen anhand von Audiosignalen in Teilzeit (50%)",
+      "url": "https://de.indeed.com/viewjob?jk=ea30b0d237239fff",
+      "company": "Ostbayerische Technische Hochschule Regensburg",
+      "location": "Regensburg, BY",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
+        "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
