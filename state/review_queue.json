@@ -1,18 +1,18 @@
 {
-  "sha": "ff9308eb9830f86a99bcbc9854d0b551a8c2a254",
+  "sha": "805bdcb8959f2c4c2db4e7917c3b6c14754e47d6",
   "rules_version": "4.2",
-  "generated_at": "2026-12-20T21:47:02.234899+00:00",
+  "generated_at": "2026-12-21T06:28:32.503034+00:00",
   "jobs": [
     {
-      "id": "ce5991eab68be204b2f69e2f",
-      "title": "AI ML Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4502823754",
-      "company": "Code Compass 🧭",
-      "location": "Hamburg",
+      "id": "8f24166a226f34ac7d1e9f0b",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "url": "https://de.indeed.com/viewjob?jk=738fd1bd89c92148",
+      "company": "notara",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
+        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -22,15 +22,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "6680a164ce8c441051c9864b",
-      "title": "Coding Expert, AI Code Reviewer",
-      "url": "https://de.indeed.com/viewjob?jk=66da124e2f8b84ca",
-      "company": "Clera US",
-      "location": "Berlin, BE",
+      "id": "3eb174d34c834e58447a2258",
+      "title": "AI Engineer (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4504355560",
+      "company": "CONSUST",
+      "location": "Germany",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
+        "AI/ML primary title",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
