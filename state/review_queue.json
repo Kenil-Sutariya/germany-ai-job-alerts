@@ -1,19 +1,19 @@
 {
-  "sha": "2605c9f87981731c98d8a77e9f5fd087b0bfe37a",
+  "sha": "8fe05253903f95f61b0e76cf7004a42ab4463604",
   "rules_version": "4.2",
-  "generated_at": "2026-12-23T09:15:08.419126+00:00",
+  "generated_at": "2026-12-23T16:43:01.684067+00:00",
   "jobs": [
     {
-      "id": "63050c9b696bf1f9d311e2a5",
-      "title": "wissenschaftliche*n Mitarbeiter*in (m/w/d) -Künstliche Intelligenz Research Associate in Artificial Intelligence-",
-      "url": "https://www.linkedin.com/jobs/view/4505601355",
-      "company": "Fachhochschule Braunschweig-Wolfenbüttel",
-      "location": "Wolfenbüttel, Lower Saxony",
+      "id": "6f6d1144ea8931a8d58e5cfc",
+      "title": "Associate MLOps Engineer (d/f/m)",
+      "url": "https://de.indeed.com/viewjob?jk=7cbf512573380962",
+      "company": "Deutsche Post & DHL",
+      "location": "Bonn, NW",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -22,16 +22,16 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "1c68c0d4e0d01b8a3a18e4c7",
-      "title": "Data Analyst / Data Scientist (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504435929",
-      "company": "DRF Stiftung Luftrettung gemeinnützige AG",
-      "location": "Filderstadt, Baden-Württemberg",
+      "id": "c2d1b92ab53cd4dffe3cacb2",
+      "title": "AI Researcher (f/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=84646b784a8c2462",
+      "company": "Sonar",
+      "location": "Bochum, NW",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -40,11 +40,83 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "f46a777d0cad98605b144430",
-      "title": "Wissenschaftler im Bereich RAG und Agentischer KI (all genders)",
-      "url": "https://www.linkedin.com/jobs/view/4504440511",
-      "company": "Fraunhofer IOSB",
+      "id": "c61d10c1b9f50db5a4cb914d",
+      "title": "Physical AI Engineer - NeuraGym (Frankfurt) (human)",
+      "url": "https://de.indeed.com/viewjob?jk=e7b498dbc21617d1",
+      "company": "NEURA Robotics",
+      "location": "Frankfurt, HE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "0c16999316b9c887ab2bd9da",
+      "title": "Physical AI Engineer - NeuraGym (Frankfurt) (Mensch)",
+      "url": "https://de.indeed.com/viewjob?jk=0246a350c6a2b333",
+      "company": "NEURA Robotics",
+      "location": "Frankfurt, HE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "0ff779c99beb5b7ae6a884f5",
+      "title": "Machine Learning Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4505931214",
+      "company": "SafeAD",
       "location": "Karlsruhe, Baden-Württemberg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "7ff3497119195177ea163763",
+      "title": "KI-Entwickler / AI Engineer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=3aded97458fa0f23",
+      "company": "A.B.S. Global Factoring AG",
+      "location": "Wiesbaden, HE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "1c6cd7a8ad979c47d7b6b7e0",
+      "title": "Clinical AI Product Manager (All genders)",
+      "url": "https://www.linkedin.com/jobs/view/4503589725",
+      "company": "Kumi Health GmbH",
+      "location": "Hamburg, Hamburg",
       "description": "",
       "status": "review",
       "reasons": [
@@ -52,37 +124,17 @@
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [
-        "RAG"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "21055bf2adbeef873ecb6bcd",
-      "title": "Data Engineer* – AI",
-      "url": "https://www.linkedin.com/jobs/view/4505161777",
-      "company": "BarmeniaGothaer",
-      "location": "Cologne, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
       "skills_in_dataset": [],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "8539af494262938913a948fa",
+      "id": "14b5e17f4fa4a164888c313d",
       "title": "Product Designer (UX/UI) - AI & Digital Products (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=17dc845f4b8223a0",
+      "url": "https://de.indeed.com/viewjob?jk=c3295096cd5d4a9e",
       "company": "Deloitte",
-      "location": "Hamburg, HH",
+      "location": "Frankfurt, HE",
       "description": "",
       "status": "review",
       "reasons": [
@@ -96,29 +148,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "b583f2c85edc71cec6a41456",
-      "title": "Business Analyst KI (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4505196371",
-      "company": "Atruvia AG",
-      "location": "Karlsruhe, Baden-Württemberg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "95df9d7b122fdfc0d42f3e56",
-      "title": "Wissenschaftliche Mitarbeiterin oder Wissenschaftlicher Mitarbeiter (w/m/d) Physical AI und Robot Learning",
-      "url": "https://www.linkedin.com/jobs/view/4505165781",
-      "company": "Hochschule für angewandte Wissenschaften Kempten",
-      "location": "Kempten, Bavaria",
+      "id": "4c3971e4a1dd1b0f30ebd266",
+      "title": "Wissenschaftliche*r Mitarbeiter*in Physical AI für mobile und humanoide Robotik (Promotion möglich)",
+      "url": "https://de.indeed.com/viewjob?jk=ecefb5f7cb0e40c6",
+      "company": "Produktionstechnik und Automatisierung",
+      "location": "Heilbronn, BW",
       "description": "",
       "status": "review",
       "reasons": [
@@ -132,52 +166,34 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "b1186ad884dd1e7098ae2f6e",
-      "title": "AI Platform & Application Engineer (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=220c4fdcef0df82b",
-      "company": "ROSE Bikes GmbH",
-      "location": "Essen, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "f2879e354fdeb0766ffb9ab7",
-      "title": "PhD Position (f/m/d) in AI for CAD: Geometry Analysis and Generation",
-      "url": "https://www.linkedin.com/jobs/view/4504040180",
-      "company": "Karlsruhe Institute of Technology (KIT)",
-      "location": "Eggenstein-Leopoldshafen, Baden-Württemberg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "8689bbb39b5731ddba045568",
-      "title": "Data Engineer – Data Warehouse & AI Foundation (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4502812891",
-      "company": "GENO Broker GmbH",
-      "location": "Frankfurt, Hesse",
+      "id": "0480bf0bf67c357e7492a939",
+      "title": "Forward Deployed Engineer – Process Industry, AI‑Native (all genders)",
+      "url": "https://de.indeed.com/viewjob?jk=abbd104ed00c00bc",
+      "company": "eschbach",
+      "location": "Bad Säckingen, BW",
       "description": "",
       "status": "review",
       "reasons": [
         "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "43b7af5211e630ee1705a2b3",
+      "title": "Backend Engineer – KI-Agentenplattform (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4494376853",
+      "company": "Infios",
+      "location": "Bad Nauheim, Hesse",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
