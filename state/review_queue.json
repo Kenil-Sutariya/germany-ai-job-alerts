@@ -1,14 +1,54 @@
 {
-  "sha": "be6a3c97ceed728fba65700c9b61ff613c2dbdf8",
+  "sha": "0f93ecc8390b050358b55dacd6cece968a4aea0f",
   "rules_version": "4.2",
-  "generated_at": "2026-12-24T08:11:29.987241+00:00",
+  "generated_at": "2026-12-24T15:42:51.441848+00:00",
   "jobs": [
     {
-      "id": "d50395449c1cfeaa158efdb7",
-      "title": "Junior AI Engineer (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504904366",
-      "company": "AMAI GmbH",
-      "location": "Karlsruhe, Baden-Württemberg",
+      "id": "31f2891733de93dcef93bf55",
+      "title": "Data Scientist u.a. Machine Learning, Python, Polars, CI/CD, MLOps, etc. (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4505975141",
+      "company": "Randstad Deutschland",
+      "location": "Frankfurt, Hesse",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [
+        "Python"
+      ],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "5d58d2af8534b1592493641a",
+      "title": "Data Scientist mit Schwerpunkt Agentic AI & Prozessoptimierung",
+      "url": "https://www.linkedin.com/jobs/view/4505940341",
+      "company": "HDI Group",
+      "location": "Hanover, Lower Saxony",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "67c9d4f741814690d86f8466",
+      "title": "GIS Data and AI Engineer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=064ee08a417622c4",
+      "company": "Deutsche InfraSoft",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,83 +62,31 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "7ae0be123ac43265f743651a",
-      "title": "AI Solutions Engineer, Business Automation (f/m/d)",
-      "url": "https://de.indeed.com/viewjob?jk=a35f90602b6efb46",
-      "company": "Isar Aerospace",
-      "location": "Munich, BY",
+      "id": "fa2bb5af60713edd1ad3cb1f",
+      "title": "Forward Deployed Engineer Agentic Engineering (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=b909d948e68b9edd",
+      "company": "PTA GmbH",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
+        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "9dba39641a755f7cd6ef5bd6",
-      "title": "AI Engineer [M/F/D]",
-      "url": "https://de.indeed.com/viewjob?jk=86b6cf8794a794fe",
-      "company": "SMAROBIX",
-      "location": "Dresden, SN",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "739d8e68862b0d6df27e7312",
-      "title": "Data Scientist* / AI Engineer* Claims",
-      "url": "https://www.linkedin.com/jobs/view/4505952803",
-      "company": "BarmeniaGothaer",
-      "location": "Cologne, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "0de0c6375d7772173b496e25",
-      "title": "AI Engineer [M/F/D]",
-      "url": "https://www.linkedin.com/jobs/view/4503861301",
-      "company": "SMAROBIX",
-      "location": "Dresden, Saxony",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "ad319c85bbdf429cef62d602",
-      "title": "(Junior) Manager AI & Digital Finance",
-      "url": "https://de.indeed.com/viewjob?jk=473a79e8225ac712",
-      "company": "Heraeus",
-      "location": "Hanau, HE",
+      "id": "6e920ea8316354892a68b44f",
+      "title": "DevOps Engineer / KI-Orchestrator (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=112a651cc7830345",
+      "company": "MB Software und Systeme GmbH",
+      "location": "Wissen, RP",
       "description": "",
       "status": "review",
       "reasons": [
@@ -112,101 +100,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "663f0885f13712353e3ac27d",
-      "title": "Junior Forward Deployed Engineer (m/w/d) eCommerce & KI",
-      "url": "https://www.linkedin.com/jobs/view/4503817381",
-      "company": "schlafgut I Adam Matheis Gmbh & Co. KG",
-      "location": "Munich, Bavaria",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "cfdb2df8142cfc1c722601a4",
-      "title": "AI Forward Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4505987185",
-      "company": "Tchibo",
-      "location": "Hamburg, Hamburg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "b5360a26d933a585f2a0734e",
-      "title": "Platform Engineer – Cloud, Kubernetes & AI Platforms (m/w/d) – Kiel",
-      "url": "https://de.indeed.com/viewjob?jk=90a30af075f9c7a3",
-      "company": "BeOne",
-      "location": "Kiel, SH",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "9025bd4ca9772c49c4c32fb4",
-      "title": "AI Data Engineer*",
-      "url": "https://www.linkedin.com/jobs/view/4505966264",
-      "company": "BarmeniaGothaer",
-      "location": "Cologne, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "8a447eda0eae2f8027406bc4",
-      "title": "System Platform Engineer KI (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=c37c6f3e67061694",
-      "company": "R+V Versicherung AG",
-      "location": "Wiesbaden, HE",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "2e084abf01d8ae2ebedbc841",
-      "title": "Product Designer (UX/UI) - AI & Digital Products (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=a87df62194d55be8",
-      "company": "Deloitte",
-      "location": "Munich, BY",
+      "id": "8aa02813031bb9699197971f",
+      "title": "AI Transformation Consultant (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=01b4ed2789c79aca",
+      "company": "AMAI",
+      "location": "Karlsruhe, BW",
       "description": "",
       "status": "review",
       "reasons": [
