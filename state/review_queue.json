@@ -1,14 +1,88 @@
 {
-  "sha": "8d42e44aa23041d72afce39e7dded2b45f58f599",
+  "sha": "2740cd2236dbb5cc951336496d22be3b9e369162",
   "rules_version": "4.2",
-  "generated_at": "2026-12-25T07:35:24.279856+00:00",
+  "generated_at": "2026-12-25T15:09:56.320983+00:00",
   "jobs": [
     {
-      "id": "0b523859410965a563d84fac",
-      "title": "AI Engineer",
-      "url": "https://de.indeed.com/viewjob?jk=865cef8592b5e33f",
-      "company": "Deluxe Media",
-      "location": "Home Office",
+      "id": "a1b3d6daa55f7d6f4b2722b2",
+      "title": "Praktikant Engineering - Agentic AI & Robotics (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=d02d92848b3f0f98",
+      "company": "Schwarz Corporate Solutions",
+      "location": "Heilbronn, BW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "581952eec23248fea24c470d",
+      "title": "Data & AI Engineer (Frankfurt or Munich, Germany)",
+      "url": "https://www.linkedin.com/jobs/view/4505208307",
+      "company": "Unit8",
+      "location": "Frankfurt, Hesse",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "0281b6ba3f73216f7c72a539",
+      "title": "AI Engineer (f/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=2d8df959fe5de488",
+      "company": "Sonar",
+      "location": "Bochum, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "e85b9a7580e63911cbdc8238",
+      "title": "Marketing Data Scientist (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4480219350",
+      "company": "PwC Deutschland",
+      "location": "Düsseldorf, North Rhine-Westphalia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "245dcfce6df8c3e00979a658",
+      "title": "Data Scientist / Machine Learning Engineer (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4505198300",
+      "company": "BEWA solutions",
+      "location": "Simmern, Rhineland-Palatinate",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,29 +96,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "54686b2da5bc202ca9de290c",
-      "title": "Wissenschaftliche/r Mitarbeiter/in (m/w/d) - Maschinelles Lernen für Umweltdaten",
-      "url": "https://www.linkedin.com/jobs/view/4504825386",
-      "company": "Universität Rostock",
-      "location": "Rostock, Mecklenburg-West Pomerania",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "54b665fbd5ac37bc0a433b8a",
-      "title": "Werde Fachkraft für KI-Integration und Prozessautomatisierung (m/w/d) - 100% Homeoffice - Auch ohne Berufserfahrung",
-      "url": "https://de.indeed.com/viewjob?jk=3dea54e79c0f653e",
-      "company": "Franklin Institute",
-      "location": "Aachen, NW",
+      "id": "d1fecae1002e4aabfac0525b",
+      "title": "AI Forward Engineer",
+      "url": "https://de.indeed.com/viewjob?jk=009ca98b14c25b82",
+      "company": "Tchibo GmbH",
+      "location": "Hamburg, HH",
       "description": "",
       "status": "review",
       "reasons": [
