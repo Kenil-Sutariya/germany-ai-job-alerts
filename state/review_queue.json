@@ -1,58 +1,18 @@
 {
-  "sha": "7adfe027e7bc8a4cd4f0a04a043ce0cc86eca1b7",
+  "sha": "8d42e44aa23041d72afce39e7dded2b45f58f599",
   "rules_version": "4.2",
-  "generated_at": "2026-12-25T01:00:35.671777+00:00",
+  "generated_at": "2026-12-25T07:35:24.279856+00:00",
   "jobs": [
     {
-      "id": "fb301f24da99330ddfbece9a",
-      "title": "Marketing/Go-To-Market Manager (m/w/d) – Agentic AI - SaaS/Software",
-      "url": "https://www.linkedin.com/jobs/view/4504214876",
-      "company": "Coduct Solutions GmbH",
-      "location": "Berlin, Berlin",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "4ecfbe1452d58ed6732d07fc",
-      "title": "Marketing/Go-To-Market Manager (m/w/d) – Agentic AI - SaaS/Software",
-      "url": "https://www.linkedin.com/jobs/view/4504217780",
-      "company": "ainavio",
-      "location": "Berlin, Berlin",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "4858e27f24563556c7469390",
-      "title": "Junior Conference Manager*in – Event Operations & AI (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=5e8b9f7056f6b8f5",
-      "company": "Rising Media Ltd.",
+      "id": "0b523859410965a563d84fac",
+      "title": "AI Engineer",
+      "url": "https://de.indeed.com/viewjob?jk=865cef8592b5e33f",
+      "company": "Deluxe Media",
       "location": "Home Office",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
+        "AI/ML primary title",
         "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
@@ -62,54 +22,34 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "1fead6a95a96dfc1a16e1d46",
-      "title": "Projektleiter Microsoft Copilot und AI Agents (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4501994279",
-      "company": "Experts Inside",
-      "location": "Berlin, Berlin",
+      "id": "54686b2da5bc202ca9de290c",
+      "title": "Wissenschaftliche/r Mitarbeiter/in (m/w/d) - Maschinelles Lernen für Umweltdaten",
+      "url": "https://www.linkedin.com/jobs/view/4504825386",
+      "company": "Universität Rostock",
+      "location": "Rostock, Mecklenburg-West Pomerania",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
+      "skills_in_dataset": [],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "9857857cbc5fbc3cc5df18d3",
+      "id": "54b665fbd5ac37bc0a433b8a",
       "title": "Werde Fachkraft für KI-Integration und Prozessautomatisierung (m/w/d) - 100% Homeoffice - Auch ohne Berufserfahrung",
-      "url": "https://de.indeed.com/viewjob?jk=abf3d3a428a865c2",
+      "url": "https://de.indeed.com/viewjob?jk=3dea54e79c0f653e",
       "company": "Franklin Institute",
-      "location": "Frankfurt, HE",
+      "location": "Aachen, NW",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "f12746d4ff2aea6a213ee821",
-      "title": "Software­entwickler (m/w/d) - AI",
-      "url": "https://www.linkedin.com/jobs/view/4505158914",
-      "company": "COPA Systeme GmbH & Co. KG",
-      "location": "Wesel, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
