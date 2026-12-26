@@ -1,14 +1,14 @@
 {
-  "sha": "2740cd2236dbb5cc951336496d22be3b9e369162",
+  "sha": "c7709364f84f9a55f0841c92c1287337c6d0a8a8",
   "rules_version": "4.2",
-  "generated_at": "2026-12-25T15:09:56.320983+00:00",
+  "generated_at": "2026-12-26T00:31:06.006139+00:00",
   "jobs": [
     {
-      "id": "a1b3d6daa55f7d6f4b2722b2",
-      "title": "Praktikant Engineering - Agentic AI & Robotics (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=d02d92848b3f0f98",
-      "company": "Schwarz Corporate Solutions",
-      "location": "Heilbronn, BW",
+      "id": "5c913c15dc1c699f7f0c7c6c",
+      "title": "Junior AI Engineer (m/w/d) | Vollzeit",
+      "url": "https://de.indeed.com/viewjob?jk=cc3d3a73d8ee9111",
+      "company": "IT Nunweiler",
+      "location": "Hanover, NI",
       "description": "",
       "status": "review",
       "reasons": [
@@ -16,18 +16,16 @@
         "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
+      "skills_in_dataset": [],
       "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
       "first_observed_in_dataset": true,
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "581952eec23248fea24c470d",
-      "title": "Data & AI Engineer (Frankfurt or Munich, Germany)",
-      "url": "https://www.linkedin.com/jobs/view/4505208307",
-      "company": "Unit8",
+      "id": "59a681ed2cce89b4a86803f5",
+      "title": "Data Scientist Karten & Payment (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4506370218",
+      "company": "Finanz Informatik",
       "location": "Frankfurt, Hesse",
       "description": "",
       "status": "review",
@@ -42,47 +40,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "0281b6ba3f73216f7c72a539",
-      "title": "AI Engineer (f/m/d)",
-      "url": "https://de.indeed.com/viewjob?jk=2d8df959fe5de488",
-      "company": "Sonar",
-      "location": "Bochum, NW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "e85b9a7580e63911cbdc8238",
-      "title": "Marketing Data Scientist (w/m/d)",
-      "url": "https://www.linkedin.com/jobs/view/4480219350",
-      "company": "PwC Deutschland",
-      "location": "Düsseldorf, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "245dcfce6df8c3e00979a658",
-      "title": "Data Scientist / Machine Learning Engineer (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4505198300",
-      "company": "BEWA solutions",
-      "location": "Simmern, Rhineland-Palatinate",
+      "id": "32719cc94142302b91d98d8e",
+      "title": "Data Scientist (m/f/d)",
+      "url": "https://www.linkedin.com/jobs/view/4504255980",
+      "company": "AB Enzymes",
+      "location": "Darmstadt, Hesse",
       "description": "",
       "status": "review",
       "reasons": [
@@ -96,16 +58,88 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "d1fecae1002e4aabfac0525b",
-      "title": "AI Forward Engineer",
-      "url": "https://de.indeed.com/viewjob?jk=009ca98b14c25b82",
-      "company": "Tchibo GmbH",
-      "location": "Hamburg, HH",
+      "id": "473b76673c7ef7106797cfea",
+      "title": "Wissenschaftliche/r Mitarbeiter/in (m/w/d) - Deep Learning für die Materialforschung (PostDoc)",
+      "url": "https://de.indeed.com/viewjob?jk=78b597bdc44e73a0",
+      "company": "Universität Rostock",
+      "location": "Rostock, MV",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "574029bdefa02c7885d17a04",
+      "title": "Product Manager (m/w/d) – B2C-Plattform & AI",
+      "url": "https://www.linkedin.com/jobs/view/4505265087",
+      "company": "Edtelligent GmbH",
+      "location": "Munich, Bavaria",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "e863e9eb061bb245d97e4a71",
+      "title": "AI Product Manager (d/f/m) - People Intelligence Apps",
+      "url": "https://www.linkedin.com/jobs/view/4497194824",
+      "company": "Taxfix",
+      "location": "Berlin, Berlin",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "53a34e3cef690b70ac963741",
+      "title": "Content Marketing & Social Media Manager – AI-Driven (all genders)",
+      "url": "https://de.indeed.com/viewjob?jk=a080844086d9f608",
+      "company": "sykell GmbH",
+      "location": "Berlin, BE",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "dd207e2edca443164ba4a62e",
+      "title": "Doktorand*in für Promotion KI-basierte Robotik und Automatisierung",
+      "url": "https://de.indeed.com/viewjob?jk=f0ae95549b1af2a1",
+      "company": "Mercedes-Benz Group",
+      "location": "Sindelfingen, BW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
