@@ -1,14 +1,34 @@
 {
-  "sha": "c7709364f84f9a55f0841c92c1287337c6d0a8a8",
+  "sha": "d484d6ed39a05a60d41c05c69b500f5412ff09ba",
   "rules_version": "4.2",
-  "generated_at": "2026-12-26T00:31:06.006139+00:00",
+  "generated_at": "2026-12-26T06:32:59.729346+00:00",
   "jobs": [
     {
-      "id": "5c913c15dc1c699f7f0c7c6c",
-      "title": "Junior AI Engineer (m/w/d) | Vollzeit",
-      "url": "https://de.indeed.com/viewjob?jk=cc3d3a73d8ee9111",
-      "company": "IT Nunweiler",
-      "location": "Hanover, NI",
+      "id": "3d18725503ced26ad3bcada3",
+      "title": "Research Associate (PhD track) for the project \"ADAPT-CODE\" in Agentic AI",
+      "url": "https://www.linkedin.com/jobs/view/4506359844",
+      "company": "Hochschule Heilbronn - Hochschule für Technik, Wirtschaft und Informatik",
+      "location": "Heilbronn, Baden-Württemberg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "unknown city/country; do not exclude German city automatically",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [
+        "AI Agents"
+      ],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "c7061ceebce2a0aea809c62b",
+      "title": "AI Solutions Engineer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=a15b6ee481727257",
+      "company": "Bertrandt",
+      "location": "Würzburg, BY",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,11 +42,11 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "59a681ed2cce89b4a86803f5",
-      "title": "Data Scientist Karten & Payment (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4506370218",
-      "company": "Finanz Informatik",
-      "location": "Frankfurt, Hesse",
+      "id": "230b4fe90539b030e545580d",
+      "title": "AI Engineer (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4504902369",
+      "company": "AMAI GmbH",
+      "location": "Karlsruhe, Baden-Württemberg",
       "description": "",
       "status": "review",
       "reasons": [
@@ -40,15 +60,35 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "32719cc94142302b91d98d8e",
-      "title": "Data Scientist (m/f/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504255980",
-      "company": "AB Enzymes",
-      "location": "Darmstadt, Hesse",
+      "id": "5d6397fde60e0761db9c3c60",
+      "title": "Software Engineer - Python, AI, R&D - Heidelberg - €80k",
+      "url": "https://www.linkedin.com/jobs/view/4504584183",
+      "company": "Findr",
+      "location": "Heidelberg, Baden-Württemberg",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [
+        "Python"
+      ],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "16bb657aa15e2eca4239faae",
+      "title": "Doktorand Informatik - KI, Bioinformatik (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4505172300",
+      "company": "Institute for Bioprocessing and Analytical Measurement Techniques e.V.",
+      "location": "Heiligenstadt, Thuringia",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
         "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
@@ -58,33 +98,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "473b76673c7ef7106797cfea",
-      "title": "Wissenschaftliche/r Mitarbeiter/in (m/w/d) - Deep Learning für die Materialforschung (PostDoc)",
-      "url": "https://de.indeed.com/viewjob?jk=78b597bdc44e73a0",
-      "company": "Universität Rostock",
-      "location": "Rostock, MV",
+      "id": "4ad41e7092de4af13d8fe913",
+      "title": "Research Software Engineer for Secure Federated AI",
+      "url": "https://www.linkedin.com/jobs/view/4504022490",
+      "company": "DKFZ German Cancer Research Center",
+      "location": "Heidelberg, Baden-Württemberg",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "574029bdefa02c7885d17a04",
-      "title": "Product Manager (m/w/d) – B2C-Plattform & AI",
-      "url": "https://www.linkedin.com/jobs/view/4505265087",
-      "company": "Edtelligent GmbH",
-      "location": "Munich, Bavaria",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
+        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -94,52 +116,16 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "e863e9eb061bb245d97e4a71",
-      "title": "AI Product Manager (d/f/m) - People Intelligence Apps",
-      "url": "https://www.linkedin.com/jobs/view/4497194824",
-      "company": "Taxfix",
-      "location": "Berlin, Berlin",
+      "id": "5043781463fc30bababc4e8b",
+      "title": "Wissenschaftliche/r Mitarbeiter/in | Doktorand/in (m/w/d) (75 - 100 %) für das Themenfeld Datengetriebene Verfahrensinnovation, Sensorik und KI",
+      "url": "https://www.linkedin.com/jobs/view/4503130555",
+      "company": "University of Stuttgart",
+      "location": "Stuttgart, Baden-Württemberg",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "53a34e3cef690b70ac963741",
-      "title": "Content Marketing & Social Media Manager – AI-Driven (all genders)",
-      "url": "https://de.indeed.com/viewjob?jk=a080844086d9f608",
-      "company": "sykell GmbH",
-      "location": "Berlin, BE",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "dd207e2edca443164ba4a62e",
-      "title": "Doktorand*in für Promotion KI-basierte Robotik und Automatisierung",
-      "url": "https://de.indeed.com/viewjob?jk=f0ae95549b1af2a1",
-      "company": "Mercedes-Benz Group",
-      "location": "Sindelfingen, BW",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
