@@ -1,90 +1,36 @@
 {
-  "sha": "8b694468b08d7b225de1763fdf2224372f066e82",
+  "sha": "12619d753a35a376e9276ee39605f2d4ed3c0056",
   "rules_version": "4.2",
-  "generated_at": "2026-12-26T13:39:47.951924+00:00",
+  "generated_at": "2026-12-26T22:14:59.583725+00:00",
   "jobs": [
     {
-      "id": "6a218960132fe326d841ac9b",
-      "title": "Junior Data Scientist",
-      "url": "https://www.linkedin.com/jobs/view/4505275818",
-      "company": "Kiteback",
-      "location": "Münster, North Rhine-Westphalia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "500f233b712ff25f37641485",
-      "title": "Data Scientist",
-      "url": "https://www.linkedin.com/jobs/view/4505276553",
-      "company": "Talemexa",
-      "location": "Germany",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "c19b2b83d71516a935f244d3",
-      "title": "Scientific Machine Learning Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4506365303",
-      "company": "Confidential",
-      "location": "Hamburg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "056f302a9d584402a5b411d4",
-      "title": "Data Scientist (w/m/d)",
-      "url": "https://www.linkedin.com/jobs/view/4497697726",
-      "company": "MAN Truck & Bus SE",
-      "location": "Munich, Bavaria",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "9320ef14aac3e08747530e39",
-      "title": "Forward Deployed AI Engineer (f/m/d)",
-      "url": "https://de.indeed.com/viewjob?jk=4cd7e2d9a6835138",
-      "company": "Isar Aerospace",
+      "id": "37824dc9f36690661de3f901",
+      "title": "AI Engineer (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=cd523045664dac72",
+      "company": "Natuvion GmbH",
       "location": "Munich, BY",
       "description": "",
       "status": "review",
       "reasons": [
         "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "0b9484d5e0b07f2f66bec343",
+      "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) – KI und Data Science für die Batterieanalytik (mit Promotionsmöglichkeit) Doktorand/in (w/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=1d3a5450c74a503b",
+      "company": "RWTH Aachen University",
+      "location": "Aachen, NW",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
