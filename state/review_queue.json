@@ -1,52 +1,14 @@
 {
-  "sha": "d484d6ed39a05a60d41c05c69b500f5412ff09ba",
+  "sha": "8b694468b08d7b225de1763fdf2224372f066e82",
   "rules_version": "4.2",
-  "generated_at": "2026-12-26T06:32:59.729346+00:00",
+  "generated_at": "2026-12-26T13:39:47.951924+00:00",
   "jobs": [
     {
-      "id": "3d18725503ced26ad3bcada3",
-      "title": "Research Associate (PhD track) for the project \"ADAPT-CODE\" in Agentic AI",
-      "url": "https://www.linkedin.com/jobs/view/4506359844",
-      "company": "Hochschule Heilbronn - Hochschule für Technik, Wirtschaft und Informatik",
-      "location": "Heilbronn, Baden-Württemberg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "AI Agents"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "c7061ceebce2a0aea809c62b",
-      "title": "AI Solutions Engineer (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=a15b6ee481727257",
-      "company": "Bertrandt",
-      "location": "Würzburg, BY",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI/ML primary title",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "230b4fe90539b030e545580d",
-      "title": "AI Engineer (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504902369",
-      "company": "AMAI GmbH",
-      "location": "Karlsruhe, Baden-Württemberg",
+      "id": "6a218960132fe326d841ac9b",
+      "title": "Junior Data Scientist",
+      "url": "https://www.linkedin.com/jobs/view/4505275818",
+      "company": "Kiteback",
+      "location": "Münster, North Rhine-Westphalia",
       "description": "",
       "status": "review",
       "reasons": [
@@ -60,53 +22,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "5d6397fde60e0761db9c3c60",
-      "title": "Software Engineer - Python, AI, R&D - Heidelberg - €80k",
-      "url": "https://www.linkedin.com/jobs/view/4504584183",
-      "company": "Findr",
-      "location": "Heidelberg, Baden-Württemberg",
+      "id": "500f233b712ff25f37641485",
+      "title": "Data Scientist",
+      "url": "https://www.linkedin.com/jobs/view/4505276553",
+      "company": "Talemexa",
+      "location": "Germany",
       "description": "",
       "status": "review",
       "reasons": [
-        "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [
-        "Python"
-      ],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "16bb657aa15e2eca4239faae",
-      "title": "Doktorand Informatik - KI, Bioinformatik (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4505172300",
-      "company": "Institute for Bioprocessing and Analytical Measurement Techniques e.V.",
-      "location": "Heiligenstadt, Thuringia",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "4ad41e7092de4af13d8fe913",
-      "title": "Research Software Engineer for Secure Federated AI",
-      "url": "https://www.linkedin.com/jobs/view/4504022490",
-      "company": "DKFZ German Cancer Research Center",
-      "location": "Heidelberg, Baden-Württemberg",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
+        "AI/ML primary title",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -116,15 +40,51 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "5043781463fc30bababc4e8b",
-      "title": "Wissenschaftliche/r Mitarbeiter/in | Doktorand/in (m/w/d) (75 - 100 %) für das Themenfeld Datengetriebene Verfahrensinnovation, Sensorik und KI",
-      "url": "https://www.linkedin.com/jobs/view/4503130555",
-      "company": "University of Stuttgart",
-      "location": "Stuttgart, Baden-Württemberg",
+      "id": "c19b2b83d71516a935f244d3",
+      "title": "Scientific Machine Learning Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4506365303",
+      "company": "Confidential",
+      "location": "Hamburg",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "056f302a9d584402a5b411d4",
+      "title": "Data Scientist (w/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4497697726",
+      "company": "MAN Truck & Bus SE",
+      "location": "Munich, Bavaria",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "9320ef14aac3e08747530e39",
+      "title": "Forward Deployed AI Engineer (f/m/d)",
+      "url": "https://de.indeed.com/viewjob?jk=4cd7e2d9a6835138",
+      "company": "Isar Aerospace",
+      "location": "Munich, BY",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
