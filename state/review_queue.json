@@ -1,14 +1,50 @@
 {
-  "sha": "c4bbd62d0c8af2615eeb90fff71eed108b40a4a3",
+  "sha": "b25e06245f8794b2c65346ad1a1ad10cc1ffb939",
   "rules_version": "4.2",
-  "generated_at": "2026-12-27T07:47:18.855852+00:00",
+  "generated_at": "2026-12-27T19:18:00.938468+00:00",
   "jobs": [
     {
-      "id": "ae062f60983c7e45245b2e47",
-      "title": "Audio AI Research Scientist — Audio Source Separation",
-      "url": "https://www.linkedin.com/jobs/view/4506613205",
-      "company": "Bose Corporation",
-      "location": "Berlin, Berlin",
+      "id": "68371b6e02bfb5e0ed36c3df",
+      "title": "Data Scientist",
+      "url": "https://www.linkedin.com/jobs/view/4506640408",
+      "company": "TaskVerse",
+      "location": "Germany",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "0ccea51f248059449a522039",
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4504719272",
+      "company": "maiergroup versicherungsmakler GmbH",
+      "location": "Hamburg, Hamburg",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "AI/ML primary title",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "332c53f73997697fe12204a4",
+      "title": "Cloud AI & Data Engineer – Snowflake m/w/d - remote - deutschlandweit",
+      "url": "https://www.linkedin.com/jobs/view/4503589357",
+      "company": "23DATA",
+      "location": "Munich, Bavaria",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,15 +58,15 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "33890adaef5ed1b065c12ccf",
-      "title": "Business Analyst (m/w/d) Daten, KI und Prozesse im Customer Service",
-      "url": "https://www.linkedin.com/jobs/view/4499419038",
-      "company": "JobRad® | Deutschland",
-      "location": "Freiburg, Baden-Württemberg",
+      "id": "2710761edfc543f5948f4cd5",
+      "title": "Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit",
+      "url": "https://www.linkedin.com/jobs/view/4503824029",
+      "company": "23DATA",
+      "location": "Berlin, Berlin",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
+        "related role with AI evidence in title; description needed",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
