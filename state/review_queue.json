@@ -1,14 +1,14 @@
 {
-  "sha": "b25e06245f8794b2c65346ad1a1ad10cc1ffb939",
+  "sha": "56a6db98a7d3900bb97f8780fecdc9fe3be96da4",
   "rules_version": "4.2",
-  "generated_at": "2026-12-27T19:18:00.938468+00:00",
+  "generated_at": "2026-12-27T22:58:40.956085+00:00",
   "jobs": [
     {
-      "id": "68371b6e02bfb5e0ed36c3df",
-      "title": "Data Scientist",
-      "url": "https://www.linkedin.com/jobs/view/4506640408",
-      "company": "TaskVerse",
-      "location": "Germany",
+      "id": "6ff5aa18772797ca9297f2bb",
+      "title": "Data Scientist Karten & Payment (m/w/d)",
+      "url": "https://www.linkedin.com/jobs/view/4506645916",
+      "company": "Finanz Informatik",
+      "location": "Frankfurt, Hesse",
       "description": "",
       "status": "review",
       "reasons": [
@@ -22,16 +22,16 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "0ccea51f248059449a522039",
-      "title": "Forward Deployed AI Engineer (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4504719272",
-      "company": "maiergroup versicherungsmakler GmbH",
-      "location": "Hamburg, Hamburg",
+      "id": "436aff52a430b66e77865c21",
+      "title": "Digital Marketing Manager – Operations & AI (m/w/d)",
+      "url": "https://de.indeed.com/viewjob?jk=1c994db395a0a3c6",
+      "company": "Six Offene Systeme GmbH",
+      "location": "Home Office",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
-        "German job location stated; contract/Blue Card not proven",
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -40,34 +40,16 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "332c53f73997697fe12204a4",
-      "title": "Cloud AI & Data Engineer – Snowflake m/w/d - remote - deutschlandweit",
-      "url": "https://www.linkedin.com/jobs/view/4503589357",
-      "company": "23DATA",
-      "location": "Munich, Bavaria",
+      "id": "7cd24d6fe058ea6822e19f52",
+      "title": "KI Plattform Engineer (w/d/m) Operations & FinOps",
+      "url": "https://de.indeed.com/viewjob?jk=a2136ad6cce1e0c4",
+      "company": "EWE AG",
+      "location": "Oldenburg, NI",
       "description": "",
       "status": "review",
       "reasons": [
-        "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
-        "job-board link; official employer URL required"
-      ],
-      "skills_in_dataset": [],
-      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
-      "first_observed_in_dataset": true,
-      "newly_posted_on_market": "UNKNOWN"
-    },
-    {
-      "id": "2710761edfc543f5948f4cd5",
-      "title": "Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit",
-      "url": "https://www.linkedin.com/jobs/view/4503824029",
-      "company": "23DATA",
-      "location": "Berlin, Berlin",
-      "description": "",
-      "status": "review",
-      "reasons": [
-        "related role with AI evidence in title; description needed",
-        "German job location stated; contract/Blue Card not proven",
+        "AI title needs human relevance check",
+        "unknown city/country; do not exclude German city automatically",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
