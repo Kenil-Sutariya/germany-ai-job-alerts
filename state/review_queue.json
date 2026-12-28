@@ -1,18 +1,18 @@
 {
-  "sha": "56a6db98a7d3900bb97f8780fecdc9fe3be96da4",
+  "sha": "49d66d11f3745972c8b01fa5fdcc5f1aac31eca2",
   "rules_version": "4.2",
-  "generated_at": "2026-12-27T22:58:40.956085+00:00",
+  "generated_at": "2026-12-28T10:26:58.234410+00:00",
   "jobs": [
     {
-      "id": "6ff5aa18772797ca9297f2bb",
-      "title": "Data Scientist Karten & Payment (m/w/d)",
-      "url": "https://www.linkedin.com/jobs/view/4506645916",
-      "company": "Finanz Informatik",
-      "location": "Frankfurt, Hesse",
+      "id": "aa97f1c3ca263e6c6e2c52d6",
+      "title": "Auditor (all genders) at AI Audit-Tech Startup",
+      "url": "https://de.indeed.com/viewjob?jk=3679dda9552da503",
+      "company": "DNL Deep Neuron Lab GmbH",
+      "location": "Berlin, BE",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI/ML primary title",
+        "AI title needs human relevance check",
         "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
@@ -22,16 +22,16 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "436aff52a430b66e77865c21",
-      "title": "Digital Marketing Manager – Operations & AI (m/w/d)",
-      "url": "https://de.indeed.com/viewjob?jk=1c994db395a0a3c6",
-      "company": "Six Offene Systeme GmbH",
-      "location": "Home Office",
+      "id": "8f286bba7172b68ab6c7290c",
+      "title": "Data Engineer (m/w/d) Data Platforms & AI",
+      "url": "https://www.linkedin.com/jobs/view/4504753322",
+      "company": "PTA Group",
+      "location": "Berlin, Berlin",
       "description": "",
       "status": "review",
       "reasons": [
-        "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
@@ -40,16 +40,34 @@
       "newly_posted_on_market": "UNKNOWN"
     },
     {
-      "id": "7cd24d6fe058ea6822e19f52",
-      "title": "KI Plattform Engineer (w/d/m) Operations & FinOps",
-      "url": "https://de.indeed.com/viewjob?jk=a2136ad6cce1e0c4",
-      "company": "EWE AG",
-      "location": "Oldenburg, NI",
+      "id": "cb137e033aeacba51df04bd7",
+      "title": "AI Operations Engineer",
+      "url": "https://de.indeed.com/viewjob?jk=a3f2eda2bdf1a243",
+      "company": "Lucanet Group",
+      "location": "Hamburg, HH",
       "description": "",
       "status": "review",
       "reasons": [
         "AI title needs human relevance check",
-        "unknown city/country; do not exclude German city automatically",
+        "German job location stated; contract/Blue Card not proven",
+        "job-board link; official employer URL required"
+      ],
+      "skills_in_dataset": [],
+      "blue_card": "UNVERIFIED: German contract, salary and residence rules require confirmation",
+      "first_observed_in_dataset": true,
+      "newly_posted_on_market": "UNKNOWN"
+    },
+    {
+      "id": "831f68300ff86e79040fc2ef",
+      "title": "AI Research Engineer - Space",
+      "url": "https://www.linkedin.com/jobs/view/4503542239",
+      "company": "Helsing",
+      "location": "Munich, Bavaria",
+      "description": "",
+      "status": "review",
+      "reasons": [
+        "related role with AI evidence in title; description needed",
+        "German job location stated; contract/Blue Card not proven",
         "job-board link; official employer URL required"
       ],
       "skills_in_dataset": [],
